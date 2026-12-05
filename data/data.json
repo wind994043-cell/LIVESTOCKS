@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T06:43+09:00",
+ "updated": "2026-12-06T06:38+09:00",
  "status": {
   "news": {
    "state": "ok"
@@ -17,28 +17,46 @@
  },
  "news": [
   {
-   "title": "내년 농식품부 예산 확정",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0xam9la0J5cG95NVl5NjItaEsyVXJVdXRmZ1RlRWI5dEp1cjhnemR0dWpvNFE5RUNHVVJkdVg1V0lxUW9nM0tYQVN6Zm9wYnpJLWx0LWtLUHNTMUZYZjJ0TkhBSHcyYnJZOS1xR05CZlhqUdIBckFVX3lxTE0xam9la0J5cG95NVl5NjItaEsyVXJVdXRmZ1RlRWI5dEp1cjhnemR0dWpvNFE5RUNHVVJkdVg1V0lxUW9nM0tYQVN6Zm9wYnpJLWx0LWtLUHNTMUZYZjJ0TkhBSHcyYnJZOS1xR05CZlhqUQ?oc=5",
-   "source": "축산경제신문",
-   "date": "2026-12-04T18:05:33+09:00"
+   "title": "농협 축산경제, 2026 전국 사료작물 품질경연대회 개최",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0wM0RpeGRwakJiNFZLbHg0ZEdNQlNzQkZ3S2didklsTTZtVXFXTkZHSXdGVlZqN1Nsc2VqdF96dXlwWlp3LVVqV01PX3Q1NTd6VFRPd0IxZndDOXJWSUhzaWw1SUZscWhlcG1KNHJn?oc=5",
+   "source": "팜인사이트",
+   "date": "2026-12-05T15:06:55+09:00"
+  },
+  {
+   "title": "한우 마리당 70만 원 손실에 한돈 덤핑까지…축산유통업계 ‘경영 한계’",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14S3owTDJqVVp4U2lOcVNHWUNHb0ZTNkdyb09Ld3BNTGRkdTBUaTZBS3RsRWs1ZEJoMVFwLTA4WEROWDZIWGVIYWVpWDYzWGVRdXNUZWlsUkRTY1lVcWNhcksyenhxZ25yclE3dk9R?oc=5",
+   "source": "팜인사이트",
+   "date": "2026-12-05T14:34:56+09:00"
+  },
+  {
+   "title": "내년 할당관세 확대…달걀가공품은 전량 ‘연중 무관세’",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LNWtrU2g2eTI2dlZtd1IxV1RFSzNzdDNZZUp6TnNvMUlNZ2RZa3VaZ0FvRW1UN0dMZXFlckVsZFZyS0paeHI4T2lZWVlROUFhcmx3enlJSk12QQ?oc=5",
+   "source": "농민신문",
+   "date": "2026-12-05T08:04:00+09:00"
   },
   {
    "title": "한우 직거래판매장 지원 5년 만에 재개…내년 예산 32억 국회 통과",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3UklUWXlVSHhlQklFeDFXd25iZENxdF9tRk9aZWpncXRuUk4wVUh1dkRRd0N3Tk9BQWlFREZDVlNmd3hSMjlTZW1CeG5zMHVYeGtIYk8zNVlPMHRZNUp0MjUwS1c?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5KMjRhMGV4YVVuUHpENGtzbm9DOEI4RzAwMGhFLXhJWXNjZHNhbjdRTnIwRlVLU2FHRm1iSWdjOFZXZ2lxcXpOeFdjSUNjcjlER0RZM1ZlQ2xFXy1zZU9qWktacmkzQQ?oc=5",
    "source": "푸드투데이",
    "date": "2026-12-04T17:54:25+09:00"
-  },
-  {
-   "title": "농산물 유통 혁신 성과, 샤론포도농원·중앙청과 등 수상",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03bzJaYXlKMkpzU2NoeFcyZ1lkYmpCeE9rMm9ra2lnS01iOEdLTDN6dGVTekVGRVB0TVFWQ1NMNmxDZFprWl85Q1BlVGhjY3I4amdnTl82SHAwNTFsaFJWY2V4MVUxNFM4OEFr?oc=5",
-   "source": "전업농신문",
-   "date": "2026-12-04T16:10:00+09:00"
   },
   {
    "title": "강원특별자치도, 태백 스마트축산단지 확약 도의회 요구에 “적절성 심각한 의문”",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWUUMzWDExV05Oc01YQXdzUmFadk9wNENmLUNRdjljbF9wYUpEaU1lSHc5TXpuMWxLMFphZEdvWmR6SzhiSU9Sc2ZnaHdjNlNOTzZSS3k1UjN0eVk?oc=5",
    "source": "강원일보",
    "date": "2026-12-04T15:03:23+09:00"
+  },
+  {
+   "title": "강원도의회 국힘 '축산단지 중단 확약' 요구…심의권 남용 논란",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uZHZVZ01YUkM3UnJ6cXhsX0VYZ3dwVVo4R05qSEc1aS1FTVg2QVRLejk2WmxuRGcxaGhLVGxyMDFmYm10NTdtUGhFZXMyclNLdnAwV1FEd25DeFHSAWBBVV95cUxQYXZJUUsxZjJWSm1LQWE1Yk9XN1h1QWQxQ04wVkpiOHVyc0ZwTmQ5N2wyZ2tNenlLRlVpUFAtTUpNb1ViUzd5UllsOHRNNzVST3dXWVlRalZ6ZENZU0tvQTA?oc=5",
+   "source": "연합뉴스",
+   "date": "2026-12-04T14:33:17+09:00"
+  },
+  {
+   "title": "축산환경 협업 우수사례 6건 선정·시상",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1VVVuT2xaY0I3cUJIeDR1UHNHcUw0ZWJ0bWd1UmlDaVRoanFuM1FjVnhub0pZZmVLSU96dkcxVldrbF80ZHctZG9uaHRqMm4yZ3RNRTFqU2hpTExCLTJtOUN2MDdLNEhK?oc=5",
+   "source": "축산신문",
+   "date": "2026-12-04T13:31:31+09:00"
   },
   {
    "title": "영덕군 축산마을, 전국 귀어·귀촌 우수사례 선정",
@@ -77,28 +95,22 @@
    "date": "2026-12-04T09:59:07+09:00"
   },
   {
-   "title": "담양군, 축산시책 최우수·동물방역 우수 수상",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE83MnUwckNYVDRtbW5PS3dGNW1IUkxPYlo3R01vQ0ZaQk05cEFrWGN1WW1zZ01fYVo2YlVUMWhVTzJ6ZExfQzFDTXpXNG5JWEpyay1vSnRuQlBfXzFzbTdoblVjSENjY2hCWE1heGlrdw?oc=5",
-   "source": "진일보 | 전남일보",
-   "date": "2026-12-04T00:15:00+09:00"
+   "title": "내년 농식품부 예산 확정",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE83SzRmeE1GQUNrN05JaWVXbkFlVTI1a3dPcXpIbGgxMzNLNEtXanJGRjJXRU5YbjMzSFJLUDFLVjRpQ1cxM3puSzFjWjBsMllQNnplTVR3M1M0dnVpVzk2eDRKb3E5dHF4TUg1SUxR0gFyQVVfeXFMTTFqb2VrQnlwb3k1WXk2Mi1oSzJVclV1dGZnVGVFYjl0SnVyOGd6ZHR1am80UTlFQ0dVUmR1WDVXSXFRb2czS1hBU3pmb3BiekktbHQta0tQc1MxRlhmMnROSEFIdzJiclk5LXFHTkJmWGpR?oc=5",
+   "source": "축산경제신문",
+   "date": "2026-12-04T09:45:16+09:00"
+  },
+  {
+   "title": "축산냄새 갈등에서 상생으로… 제주 금악마을 개선 사례 ‘대상’",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5NLXRXMHd1enJHcFFTeHRzRnVhUDl4emcyVlpEZHJmeWFiUFVLbnRMN1pDWExLOXRHQVRCZmFQT001RC1LM1NrUmw1Q2MxbVBzSk1tVFI0V2p3ZUVmSlV6Ui1NcEVTTHRu0gFsQVVfeXFMUDhzQ2JjYnRQRDN6WTVFY2ExMDRYaFlNYzA4ZmxsMDlDS0taSFVTV0tXZk5BWnUtTGpUeUdhekI1VWQyRDIzQjNQX05GT2dYMHlsU1otRDJFUWpQQkdRUlRiQy1nSmhkV3FzSVVs?oc=5",
+   "source": "한돈뉴스",
+   "date": "2026-12-04T04:57:00+09:00"
   },
   {
    "title": "광주축산농협, ‘조합사업 전이용 한마음대회’ 개최",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rb1QtNk5UcnBsSWt2OWRRR3JCSV9rNlFOM2VsOFpuLWNLWVpDQm94UlBqOEtnNWNiYjNCWUQ5MWJqcl95NXQxNTFlZk04UEp6bjVxelFFRl9Cdw?oc=5",
    "source": "농민신문",
    "date": "2026-12-03T17:29:00+09:00"
-  },
-  {
-   "title": "포천시와 한돈농가 도유축산, '글로벌비젼네트워크 환경대상' 수상",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1OSEJIajdtY2RyeXlaQUtZRUZwcVh4SWMzYkV4c3k4Tm5odWlObDMyVDFwYUlyZk9XaGhHSU5kVWtIaV8yV2ZISG1wY0d2RTFmLUJaQ0swWF92YkZqdjhVb01FeEE?oc=5",
-   "source": "매일일보",
-   "date": "2026-12-03T13:49:29+09:00"
-  },
-  {
-   "title": "유기축산물, '인증 유지 환경, 생산·유통·소비 기반 강화 '필요",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE50Y3JzSEhrRzdSNVFxUUFxQVJrMUMxQ3NabWV3V0FiTml1QmtwczU4R3drZVpQTFFDTFNEcndiRkpFNmM0dXprWVBUYlFvOEpfTG81VW1td2NtRmp3Yk5WTWdrSFJXQUN4UUFKaA?oc=5",
-   "source": "전업농신문",
-   "date": "2026-12-03T13:30:00+09:00"
   },
   {
    "title": "농관원, 친환경축산직불금 22억원 지급",
@@ -119,6 +131,12 @@
    "date": "2026-12-03T11:00:06+09:00"
   },
   {
+   "title": "농식품부 예산 22.9조 '역대 최대'…농지 매입 1.2조 증액",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE50MjBtZk50bEQtTlhMeDk0WG94MWszRmszM1VoQ1hGblZrczdiaTFlYmVFVDFRWVJtX1pDUHR4VnRIQk9yZlRTUVJHb0JDM2RCN0JuQdIBVEFVX3lxTE50MjBtZk50bEQtTlhMeDk0WG94MWszRmszM1VoQ1hGblZrczdiaTFlYmVFVDFRWVJtX1pDUHR4VnRIQk9yZlRTUVJHb0JDM2RCN0JuQQ?oc=5",
+   "source": "더팩트",
+   "date": "2026-12-03T10:57:00+09:00"
+  },
+  {
    "title": "내년 농식품부 예산 22조8536억원…국산 농축산물 소비·가공 기반 확충에 힘 실어",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvLXg4cVRfLWV5cklBc2YwR3F5ck1xbGpvYjYyNE9hYjRQcV8zVU1SZ1dlbENIbDA4UFV1U2IwS29LV2pMQjhaVEZ4SkMwX1lVZ0hCSkYwN0ExVlNHaURKZm5rNkZuR2hGYk5KOQ?oc=5",
    "source": "푸드아이콘",
@@ -131,44 +149,54 @@
    "date": "2026-12-03T07:00:00+09:00"
   },
   {
+   "title": "11월 소비자물가 2.7%↑…3개월 연속 둔화",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tVko4a01uRDhSWlpCRi04WVBJVGF4b2kyOVhjczBHQkcyTUNyUmpMcFBDeFQxdDhGX2ZnTzdwbllVWVU1bWgtaXNvWE4xc281RVdPTzVURUF5dVpES1lNWVRRVnJnc3poRl9jZA?oc=5",
+   "source": "대한민국 정책브리핑",
+   "date": "2026-12-02T23:06:58+09:00"
+  },
+  {
    "title": "동원수산·롯데웰푸드·농심 '신바람'… 식품업종에 매수 온기 뜨겁다",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9GZHhyUXFwMzNvS3doZDJ2bmNuZExESEZLeWQtUkhLQXJiZ3I4MmxyUjlRVV9qTEFVSHZja2xJNkJac3dZNURfZGxsdHRvdXlNSjZmWjhCVHRZbVBjeF9TUkJQWnV1SE1ERXFNN0VIT0wwRk9GbWFJ0gF3QVVfeXFMT0ZkeHJRcXAzM29Ld2hkMnZuY25kTERIRkt5ZC1SSEtBcmJncjgybHJSOVFVX2pMQVVIdmNrbEk2Qlpzd1k1RF9kbGx0dG91eU1KNmZaOEJUdFltUGN4X1NSQlBadXVITURFcU03RUhPTDBGT0ZtYUk?oc=5",
    "source": "핀포인트뉴스",
    "date": "2026-12-02T19:53:06+09:00"
-  },
-  {
-   "title": "등급판정부터 영농 지원까지… K-축산 AI 혁신 이끄는 축평원",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9JUllYMzM1amtvNGhhdl9EMVNaUXhOaVhRZUMyUkxvTHVSVmwtT3pfTVBoWXFoN013N2ptd2UwV1JpWmo5U3FoblUtaGtZOHVidmxscXRKUUlHYmpvVGtMMUd2SS1KLXhxV3dHYVBR?oc=5",
-   "source": "아시아투데이",
-   "date": "2026-12-02T17:38:32+09:00"
-  },
-  {
-   "title": "11월 소비자물가 2.7%↑…3개월 연속 둔화",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYjliNzB2ZzZvTmdWN0gwcVNEQmo1cTVSZzZsd1F2c3dCcWdEcFg5NjR1b0ZuMTRsUjBjakh6ZTEwSXcyTnhWWGxLVTR3T2JhTUVfN2xnbHNFS3hydVhiTXlCZWJOejdmZDBBSGV4YVdRQ3BjRFlMSmhuV1hFbkJQbnhfWFVLV3hBaWc?oc=5",
-   "source": "대한민국 정책브리핑",
-   "date": "2026-12-02T17:10:05+09:00"
-  },
-  {
-   "title": "광주축산농협, 축산인 한마음대회 개최…500여명 화합",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5MMml1bmNfUnVlNVJhc1UyNmxXWXgwN1hjYThJbHV2dmZjRFFDUGRuRnRlWlJkbzJuSVZNVGItU1VndkJnZW9rS2lWSS1paGQ3NENkczB3WmlEdUxYXy1rQU5qVVM0Q1gyNHN5b3M4MA?oc=5",
-   "source": "진일보 | 전남일보",
-   "date": "2026-12-02T14:50:57+09:00"
-  },
-  {
-   "title": "축산물품질평가원, 국내 첫 한우 부분육 온라인 경매…595kg 거래",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CeXBwcWVhTWtjSGdyb3ZnUTEzQzNQamhwV0VBTFVjdG43WVBQVnh2VUp3NE0xTE9kRTk3Q2NWVUIyU084ZEJ2OUt0aDRZMDJlR0x1eGZYNWlVdnRmV0xZZUtHS19iQQ?oc=5",
-   "source": "푸드투데이",
-   "date": "2026-12-02T14:28:23+09:00"
   }
  ],
  "disease": {
   "counts": {
-   "구제역": 23,
-   "아프리카돼지열병": 18,
-   "고병원성 조류인플루엔자": 13,
+   "구제역": 25,
+   "아프리카돼지열병": 16,
+   "고병원성 조류인플루엔자": 11,
    "럼피스킨": 8
   },
   "items": [
+   {
+    "title": "강화 이어 안성서도 구제역",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE83NmQ5RFpYblI5RU10T3dtdUU3NUZNekFqZmRYcm5WOXVNUzFTcDYwNVJoYlJUZldvbTc1NnJiWUk1bmFESzlZXzM3enZidF81TS02QzN3Nll0Y1lWVDZIRTgtSmVYSE1DVWNqblVR?oc=5",
+    "source": "농업인신문",
+    "date": "2026-12-04T10:52:13+09:00",
+    "tag": "구제역"
+   },
+   {
+    "title": "경북 고령군, 고병원성 조류인플루엔자(AI) 차단방역 총력",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45MGRoWnFxUFJVRXpFS0ZKcG1sWUxhVlgzZnBmNmtpbHFLMGxBaFZNMzdpVTlleDBkYTEtaTJkb3M2QUJCUnFkMy1kX1Z2eENPT05VeXFlVVo3clhrS0hNNU1Hc0xQWV9IMmlXNw?oc=5",
+    "source": "농수축산신문",
+    "date": "2026-12-04T10:38:01+09:00",
+    "tag": "고병원성 조류인플루엔자"
+   },
+   {
+    "title": "보은군, 드론 활용해 아프리카돼지열병 차단",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE54b0I4VktfLWMwYlptOEZBUTh6UmU2T2FleXRxSWN1NDB5MEQxNHl6OGZGazl1OUE2ZHpYYzZPa1ZITXcyRGxHMjEtaHB4d0tBcXZDNWVUZ0ZOZDBwYlNUTGtaN1NQdw?oc=5",
+    "source": "보은신문",
+    "date": "2026-12-03T16:31:04+09:00",
+    "tag": "아프리카돼지열병"
+   },
+   {
+    "title": "'구제역' 빈틈없는 백신접종...\"차단방역으로 막는다\"",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1iSVFxQ0JKdzVBazFWTWlqazdhNkJka3NWa0hTbkpRZVJjSDhkM25wTXNNU3JGalRrUE9fRmM5NFZSRGV6bFFYeUZLZ2M1RTNybl9jLTA4X05wRG5DTTZBXw?oc=5",
+    "source": "한국농촌경제신문",
+    "date": "2026-12-03T13:15:03+09:00",
+    "tag": "구제역"
+   },
    {
     "title": "아프리카돼지열병(ASF) 방역대책 추진현황 261202 18시기준",
     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPb0k5ekdLVFR6UVhwVnJTNWgzR3VvYUZHeGJJTkcxcUlwNmJFYmhtVFVFT2tEOE9WU1lOQS04UE5ub3JQRF94dkg1T0o0ZVNoNnlmT1hlQ0FMcUJ5cWs0cGt4ZmVUTERPLWZqQVZwNTJtTlFjMHhaZm1vT1R3WUczM3cwMG4?oc=5",
@@ -184,13 +212,6 @@
     "tag": "고병원성 조류인플루엔자"
    },
    {
-    "title": "한돈협회, 「아프리카돼지열병(ASF) 긴급행동지침(SOP)」 개정 적극 환영",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBFeEZNUTBURUNacVdnOVhFdE5PUGdkdTlCUU1LYk5ta19QWDViSGpzSHVheWRlOXM5enR2Y2szaWVwMVNnZmtpUXZ0M3I4dnRidjFMWTU1MUNpRFNqa3RoUzRQSU9xNml3cDk2Z2t3?oc=5",
-    "source": "팜인사이트",
-    "date": "2026-11-30T13:03:20+09:00",
-    "tag": "아프리카돼지열병"
-   },
-   {
     "title": "겨울 철새서 잇단 확진…수도권 조류독감 비상",
     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB6eVdyR1lTd3BCZFNSUkRzaXhGRTVSOXVGUWNPTlkza2MxT1J6a0Jfd1RmdXV0RDN6ZGpCODUzejdkRVNIOVhVTnR5WjJmVGlncU5OSVlBaTlEbC1TY0VEWjBOUjhzZkU?oc=5",
     "source": "연합뉴스TV",
@@ -203,6 +224,13 @@
     "source": "세이프타임즈",
     "date": "2026-11-20T17:00:00+09:00",
     "tag": "아프리카돼지열병"
+   },
+   {
+    "title": "영암 오리농장 조류인플루엔자 고병원성 확진",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9IX3FZNjBXdFV4cnJEQVBpclZKbmhiTzJzcWF1blJkOUNBRWx5Sng5WDZHWjFhSWRuc2hLeGFvQndUU3lzYjdFVHo5bW85Qm5URWFSM1JzZ2dJZW8?oc=5",
+    "source": "KBS 뉴스",
+    "date": "2026-11-20T17:00:00+09:00",
+    "tag": "고병원성 조류인플루엔자"
    },
    {
     "title": "고병원성 조류독감 확산 차단…지방정부 방역·재난관리 역량 결집",
@@ -233,18 +261,11 @@
     "tag": "아프리카돼지열병"
    },
    {
-    "title": "제주도, 아프리카돼지열병 유입 차단 총력…내년 2월까지 특별방역",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLODA0c0xEX3pmRzNzX082LVAwMVpRSWotZkJEQzE5STdBaS1TbW14ODNVTXM1OW91SWdtT2FESElkdFFuTHdhcUI1TVR3NWVUTE9Ebl9BaFJ5MzYxeTRvVTB1NnVucHBsUFHSAW5BVV95cUxPcmFnQjNkQy1VZjV1U0tVTWFGSFRxTlF3Mjlyc081aDJmcmNueWpSV3pKdEtKbl93c2IyT2RLbUFRNV9WS2ZpYllicFNueTdCRmNhQlNkQ21TaFVQTXpzaVBoQlVWWjNuNjBlR0YtUQ?oc=5",
-    "source": "제주뉴스",
+    "title": "제주도, 겨울철 아프리카돼지열병 유입 차단 강화",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5MczZWLXhCWlJNQVlJUVpZeEJwVFF6WWpkczFpVkZGNXNYZHRwR2c4dG4zajRfajh1VkFtbTRfRUhtM3p0bGhpLWZCMG5FYjh0TGs4NGo0Vm43NjJ0SVUycDBxU0ZFQU5WaElJdk9B?oc=5",
+    "source": "지금제주",
     "date": "2026-11-18T17:00:00+09:00",
     "tag": "아프리카돼지열병"
-   },
-   {
-    "title": "행안부,고병원성 조류인플루엔자(AI) 확산 방지 16개 시·도 특교세 70억 원 조기 지원",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5tSDNBNmJ0QS1hMHlUVXN3RVJpVHF6ZGtlSUNubmdzODZIbm92STlTS0o1eEdfRGhpVHhsSEFlTUhGVXZfTGp2RFUxdUJoNHdVaWhqaWtDOHQ1UmRQWXl1VU85ck95WmxOME13?oc=5",
-    "source": "농어업경제귀농신문",
-    "date": "2026-11-16T17:00:00+09:00",
-    "tag": "고병원성 조류인플루엔자"
    },
    {
     "title": "올해 소 럼피스킨병 332건 발생 ‘역대 최대치’",
@@ -259,27 +280,6 @@
     "source": "돼지와사람",
     "date": "2026-11-15T17:00:00+09:00",
     "tag": "아프리카돼지열병"
-   },
-   {
-    "title": "조류인플루엔자 전국 확산…경상남도 “차단 강화”",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJWGdkR19NOV80Z1hSRTdITXYwbVExbXJpelhyWnhlcWVXaDctSjhYU2tXcFQwMmxubV9rTTZvUDFoR09lN0FBaGtwamtUQ1ZKMWIxNEpyTWhTdXM?oc=5",
-    "source": "KBS 뉴스",
-    "date": "2026-11-15T17:00:00+09:00",
-    "tag": "고병원성 조류인플루엔자"
-   },
-   {
-    "title": "구제역·고병원성 AI 동시 발병",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE82ZS1GRDctS0dUWGh4amxEdDBzV2psNkh6bkplYWRGUXV2WWRsVWhhYWxKWDMwVmp3eGJTUFNKalRacS1oYld1Ri1TcktkX2ZnOV81TDZuTG43UFdUaExIcWc1Y3pBM0oyTjhQU1hn?oc=5",
-    "source": "팜인사이트",
-    "date": "2026-11-13T17:00:00+09:00",
-    "tag": "구제역"
-   },
-   {
-    "title": "예천 소 농장서 구제역 발생..인접 6개 시군 긴급 방역",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBEU3NUNlUwS2xvRklIUmtxdUJYdV9lYTdVVzF5N3NSQmhMT0w0U0tkbHk3NGVYcjczVFo3TnVjOWxBcHF3TFB0U1ZqUnluY3BkVmQzcGNQcTVUemkwRnJQMWJHaUlKSWQ2?oc=5",
-    "source": "안동MBC",
-    "date": "2026-11-13T17:00:00+09:00",
-    "tag": "구제역"
    }
   ]
  },
