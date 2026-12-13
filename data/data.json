@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T06:57+09:00",
+ "updated": "2026-12-14T06:53+09:00",
  "status": {
   "news": {
    "state": "ok"
@@ -12,10 +12,23 @@
    "msg": "KAMIS_KEY / KAMIS_ID 미설정"
   },
   "stats": {
-   "state": "ok"
+   "state": "error",
+   "msg": "URLError: <urlopen error timed out>"
   }
  },
  "news": [
+  {
+   "title": "전국 '깨끗한 축산농장' 8,597호 일제 점검 나선다",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5yTTRuT2ZmNmRGU05ETGxSTG1SWWY4YjA5UUJCVHgyVWNTa09tLXJXNHlSbXhKY1JiRVhBTGNFbUFrVGRvSUhFd1BxNWRMaFRiWnhIZmM2ZUt0ZWFlZUJlSUk2QXM?oc=5",
+   "source": "돼지와사람",
+   "date": "2026-12-13T18:43:03+09:00"
+  },
+  {
+   "title": "한우값 고공행진 속 진천몰 연말 할인…불고기·국거리 1만 원대",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE92ckFHS0tuT1dHb0UwRG1tZ3p4YzliM3MwUDBLS19jTmlJZ0NCRUhmV1ZaWE9GVW5YN0gwNTUtcS1YbjVMN3ZLbVpZSjV5UVF6TzRsMEJoVlFIMmg3SmdZNmZLN1lnMTBPSkHSAW5BVV95cUxPSmphc2l6dEtEOVpYa0wxcWkyY0dBczJnWW05TGJuM3c0bTloWjV0OTRXbnNhejVQb05TUmh4LU5uS2pYT0p0ckVtT2czMDNPSUpSWEQtZlowbFRnVG5BMUV1MWNSN3huVF9GOXpHQQ?oc=5",
+   "source": "중부매일",
+   "date": "2026-12-13T12:47:27+09:00"
+  },
   {
    "title": "\"농축산 가격 안정이 물가 잡았다\"…물가상승률 3개월 연속 둔화",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1oeFhia1RZYzBRMXZqWW9XNTBNdmEtT3JKR1JDb29MUWtIY2VoQWZfSjN4OVVGV3hRaGh2VDJIVzNSbTFxZGdEdGdTNHlJcnYzM2c?oc=5",
@@ -65,6 +78,12 @@
    "date": "2026-12-11T16:55:11+09:00"
   },
   {
+   "title": "가축분뇨가 퇴비·에너지로…수원축산농협, 지속 가능한 축산 앞장",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5TcDNqcVZuLXZPMmQ3dnotYUU5NzI1TTVhNDBLN3FyWEVGN3dZc2hPV29vWkFUVmdYOHM5ckNXTmZiMlBnc2NDdXlmZTJicURjYTdFSElzWW01QQ?oc=5",
+   "source": "농민신문",
+   "date": "2026-12-11T16:43:00+09:00"
+  },
+  {
    "title": "축평원, AI·데이터 기반 축산유통 미래 위해 학계·산업계와 머리 맞대",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9SR2U1c21zMUlGbldJWi00YjRxOGtKbUF5NVZ0Zmh3U2kwRHBsRzFkVG4zU3B6VmRHSEsySFRtaWplT1AyQllJcWo0UEg1Z0Y0dVpGUlVxT2pydE1pUldxaw?oc=5",
    "source": "한국농촌경제신문",
@@ -95,6 +114,12 @@
    "date": "2026-12-11T12:44:02+09:00"
   },
   {
+   "title": "[식량과 식탁사이] AMS 한도가 확대되면 농민들에게 유리해질까?",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5PNENlTEV3T3p3TkNzVkxzdmpkNEtPZnRIcjc2MlloUUNZMmtfREc1ejVqS21yTFlld0R2R2JiQmFHZEFMbUp1cHZWSnNMX0s1MDVZNTM3ZXgtTnNCRm0wRXh6UUZfVzlVUWlBb3J3?oc=5",
+   "source": "팜인사이트",
+   "date": "2026-12-11T09:57:10+09:00"
+  },
+  {
    "title": "서건호 교수·이민자 연구사·김영준 팀장, 농림축산식품 과학기술대상 수상",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9nVGJMREtla0l5TXlsXzJfUXk1Vmh3S3MxN1I2OENkTDVXVmYyMzNaUDlxQ1RiSXJab01CeXZzMkNKZ3hsdDB1Tm1VQ2VmaUJrOGxwUHVhU0lreVlCSU9wdFd2QWMyUUFY?oc=5",
    "source": "데일리벳",
@@ -119,12 +144,6 @@
    "date": "2026-12-10T22:06:52+09:00"
   },
   {
-   "title": "기후재해 피해 심각한데 소비 부진까지…배추·무 가격 ‘약세’ 전망",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01eXBDM1VJZ0R3YnEwVGk3VW1XWW1oRWZLaDNub0gwSk4zN0xKNFZvemZfZXVlUVNlcW5yNjdteG1wN0VhVmpmTGpkeUkzbE9sYi11aTlxdm5qcUd3MGtRdlota1lxcmPSAWtBVV95cUxOMi1PTHktWEtOTFRGdVhqR01fbWZxenY1b2NWV2U2ZTlpbkw0RktIUzY4OTBxVzB3ZVdyN2ZDMVFnNmVRd0xsMVFHNzdMaEI0Tm83ZnhRUG9mellVREgzY3BlTmw2NE9qcUVNSQ?oc=5",
-   "source": "한국농정신문",
-   "date": "2026-12-10T18:31:32+09:00"
-  },
-  {
    "title": "축품원, 저탄소 축산물 공급 확대…‘여기고기’ 가격정보 강화",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WTHJVUFlQZ0tTNU05UmpaTDAybXprcnoxbG9ReDNnckRMSEthTkkyX2w1anhqN0Ixdmcwa1VwZVB4NHZVbE1NczZkOVhWZkRNWnN1bHZxMVlBQUI2MzNCU1EwakQ1dw?oc=5",
    "source": "푸드투데이",
@@ -137,38 +156,27 @@
    "date": "2026-12-10T14:22:32+09:00"
   },
   {
-   "title": "LG전자 ‘퓨로텍’, 농림축산식품 과학기술대상 장관 표창 수상",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NWDVLbE94dDNpRVAzYmtrTklzNDlZVS1rUnhMbmF3X0N5TEhxMEx1TVNaWFJUSlZSOTR1aDkybWVWbWNBM1VUTzZ1aERLeUNqTFVHNDRvaWxPdFZhZjBzMzRBYlVkZ2xuUm40d9IBcEFVX3lxTE9mQkROVWN3clg4SGFmcDFhSjFKclBhZjNia0RYNjJtdEZhdmRQLU9Ldi03enpzUC1jSlUwM1liYzdDaFdOZExZbUlZT2JhR3N3eGkwVjdPZUw3c0lKb3RHbGtRTDlLWUVPalNGVlMwdkY?oc=5",
-   "source": "전기신문",
-   "date": "2026-12-10T09:40:58+09:00"
-  },
-  {
    "title": "'축산, 현장 행정을 말하다' 공로패, 안성시 김수빈 주무관 수상",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB1RXNka1RyOWlfVEtIR09wckdjTmxxbmotQkZzbXRRM08xZ0xIMzFJSUdETnJseFlYakdiTWdCOHlBcFg3N1IzWkV0SndiazRLcU5zSWJMSUlJcFRheGl3VWpvR2U?oc=5",
    "source": "매일일보",
    "date": "2026-12-09T23:14:40+09:00"
-  },
-  {
-   "title": "ASF 확산 경계감 고조…전진바이오팜·코미팜 주가 호재 있나 보니",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5LVkdLSllldTg2VXM0RlVBTHpaRFJqYmZIZzRRUHpTWUd1Um8waDY4SVBQSUJ4dmZXTC1JdkxlckFhVmxBVmlQcUxtUWtENmZiU0tmOGVVeHhjUE5oZTdLZ0JnblpKdmZ1Y0xZSmVxUFdaR1JTLVlv0gF3QVVfeXFMTktWR0tKWWV1ODZVczRGVUFMelpEUmpiZkhnNFFQelNZR3VSbzBoNjhJUFBJQnh2ZldMLUl2TGVyQWFWbEFWaVBxTG1Ra0Q2ZmJTS2Y4ZVV4eGNQTmhlN0tnQmduWkp2ZnVjTFlKZXFQV1pHUlMtWW8?oc=5",
-   "source": "핀포인트뉴스",
-   "date": "2026-12-09T15:35:38+09:00"
-  },
-  {
-   "title": "김종훈 축산환경관리원장, 제주지역 축산악취 관리 우수농장 현장 점검",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE93cVhoS2t2RndhQzF4ZUhnNjlWbTFnRmxUT3h1N1c2YzlGTnlaNDNjWURIbDZyNzByd3M1LTYzR0JKNC1OUnJjak8yWDYyTGpycnBiWi04SGpKSnJ3STI0eQ?oc=5",
-   "source": "한국농촌경제신문",
-   "date": "2026-12-09T15:25:32+09:00"
   }
  ],
  "disease": {
   "counts": {
-   "구제역": 12,
-   "아프리카돼지열병": 13,
+   "구제역": 13,
+   "아프리카돼지열병": 11,
    "고병원성 조류인플루엔자": 12,
-   "럼피스킨": 13
+   "럼피스킨": 11
   },
   "items": [
+   {
+    "title": "여주 산란계 농장서 고병원성 조류인플루엔자 확진",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE03ZXJJOHQ4VkNMMl9XRm82TDFKMVdYSXVWOHQ0R1gybVBSRlhzZmdBYjdWMnBRUm91RENvUXZvVU13d2JUSjZPVlB4SlprdU1LNzhENmVETERhWmZwWHV3SNIBYEFVX3lxTE03ZXJJOHQ4VkNMMl9XRm82TDFKMVdYSXVWOHQ0R1gybVBSRlhzZmdBYjdWMnBRUm91RENvUXZvVU13d2JUSjZPVlB4SlprdU1LNzhENmVETERhWmZwWHV3SA?oc=5",
+    "source": "연합뉴스",
+    "date": "2026-12-11T18:17:16+09:00",
+    "tag": "고병원성 조류인플루엔자"
+   },
    {
     "title": "녹십자수의약품, 럼피스킨 선제 방역 강조",
     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5SSnZpbXdIWVZMOXJ3UWlXcEE1U2xJcTJnSmpvZWNoS0x2LXVzNnR1czFqLXJKUXlZTFROTDRNeEdaaVllWWs5WGtXZTlEQ2xFMjhsX2hHdFhSaGRZdjJyYlU0T0VRQlhESVFtTWdqTDd1UdIBckFVX3lxTE5SSnZpbXdIWVZMOXJ3UWlXcEE1U2xJcTJnSmpvZWNoS0x2LXVzNnR1czFqLXJKUXlZTFROTDRNeEdaaVllWWs5WGtXZTlEQ2xFMjhsX2hHdFhSaGRZdjJyYlU0T0VRQlhESVFtTWdqTDd1UQ?oc=5",
@@ -198,17 +206,17 @@
     "tag": "아프리카돼지열병"
    },
    {
-    "title": "전남광주, 조류인플루엔자·토마토 바이러스 확산에 방역 비상",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41Yzl6VC1PTmJ1aVN5TWVhUDN0ZVhKZkVQTXB3M2NpempFRlh0blB4X3MwUmxiWFpyS3NMRmd5clJLbXNTX1dlbzdVZER6dXlsell3SjNKa2NuSFk?oc=5",
-    "source": "연합뉴스",
-    "date": "2026-12-08T10:21:35+09:00",
-    "tag": "고병원성 조류인플루엔자"
-   },
-   {
     "title": "강화 이어 안성서도 구제역",
     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE83NmQ5RFpYblI5RU10T3dtdUU3NUZNekFqZmRYcm5WOXVNUzFTcDYwNVJoYlJUZldvbTc1NnJiWUk1bmFESzlZXzM3enZidF81TS02QzN3Nll0Y1lWVDZIRTgtSmVYSE1DVWNqblVR?oc=5",
     "source": "농업인신문",
     "date": "2026-12-04T10:52:13+09:00",
+    "tag": "구제역"
+   },
+   {
+    "title": "'구제역' 빈틈없는 백신접종...\"차단방역으로 막는다\"",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1iSVFxQ0JKdzVBazFWTWlqazdhNkJka3NWa0hTbkpRZVJjSDhkM25wTXNNU3JGalRrUE9fRmM5NFZSRGV6bFFYeUZLZ2M1RTNybl9jLTA4X05wRG5DTTZBXw?oc=5",
+    "source": "한국농촌경제신문",
+    "date": "2026-12-03T13:15:03+09:00",
     "tag": "구제역"
    },
    {
@@ -254,11 +262,11 @@
     "tag": "아프리카돼지열병"
    },
    {
-    "title": "경기도, 고병원성 조류인플루엔자 추가 확산 막기 위해 도계장 5곳 긴급 방역점검",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcWxGZ2FwaTcyYkZfQWEzWkpDOGhtc09DaUZDOHdSTDF0Y1A3ajQ5aGc1NHh0OXZ4WmdVdGQ4MDMwMUVLR094dW9PRVowOHBQWlpEb21QVGl5UzVKY21HemhCWFNTZkJMLW45TmxZVUxfOHlkV0ZMcmpPT3VHVkplNVZsN1E?oc=5",
-    "source": "경기도뉴스포털",
-    "date": "2026-11-23T17:00:00+09:00",
-    "tag": "고병원성 조류인플루엔자"
+    "title": "농협, 럼피스킨 피해농가에 긴급 자금지원",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9SaVFCS0tDQUQzRnd5TFBWYmd5cWY1eFFrU09XQU9IWXEwVnV2ZzJkUkh2SklJbUJtNWJlUTNkUWY1RThPM05LSUZjN3lYVDBfWGtFRVlFUVRtbUs3bmVUTFBQZ19QM1VF0gFsQVVfeXFMUF9lOVpFMVRmRTY0aTUtTTl1a0ZkTmhrU2NNejF0dktwWlI5cmRIbDBNVmVtd1VMekczM1UyenhTd1RJQTZHa1A5NWhUTXdVdjBlbXlKRFE3TnRyanRUd0Z6QTFLZGxhX2IwZC1R?oc=5",
+    "source": "농축산기계신문",
+    "date": "2026-11-25T17:00:00+09:00",
+    "tag": "럼피스킨"
    },
    {
     "title": "겨울 철새서 잇단 확진…수도권 조류독감 비상",
@@ -268,17 +276,10 @@
     "tag": "고병원성 조류인플루엔자"
    },
    {
-    "title": "아프리카돼지열병 '3.9배' 늘었는데 차단망 걷는다고 ?",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9DZ1FhbDFUWGhPRnd5QjNQQVdFMVlObDQ0MEdFSGZjaWo4SEY3YzBhVXc5dGxqR1ZiSzFzR1pTeFB5RVM2anJoajlkUWx6dF9uS3RabXVDMnhnV0Z1YVRhZFByU2xPS29EUDQyNTgzSdIBc0FVX3lxTE5Xa2N0eTJjT2w1ZU04c3pRR2xQYTVLRU1rOXJDWHJnYnQ2VTJ0T1d2NXNxLWdLVnJ5V29jSnpybGxaQkVQOENrRko2U1ZoOXBaV2NNNVZjdVBvLVBRYzdSX3E0bng1ZDVYTmZQSEQzOTlMZnM?oc=5",
-    "source": "세이프타임즈",
-    "date": "2026-11-20T17:00:00+09:00",
-    "tag": "아프리카돼지열병"
-   },
-   {
-    "title": "영암 오리농장 조류인플루엔자 고병원성 확진",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9IX3FZNjBXdFV4cnJEQVBpclZKbmhiTzJzcWF1blJkOUNBRWx5Sng5WDZHWjFhSWRuc2hLeGFvQndUU3lzYjdFVHo5bW85Qm5URWFSM1JzZ2dJZW8?oc=5",
-    "source": "KBS 뉴스",
-    "date": "2026-11-20T17:00:00+09:00",
+    "title": "경기도, 고병원성 조류인플루엔자 추가 확산 막기 위해 도계장 5곳 긴급 방역점검",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcWxGZ2FwaTcyYkZfQWEzWkpDOGhtc09DaUZDOHdSTDF0Y1A3ajQ5aGc1NHh0OXZ4WmdVdGQ4MDMwMUVLR094dW9PRVowOHBQWlpEb21QVGl5UzVKY21HemhCWFNTZkJMLW45TmxZVUxfOHlkV0ZMcmpPT3VHVkplNVZsN1E?oc=5",
+    "source": "경기도뉴스포털",
+    "date": "2026-11-23T17:00:00+09:00",
     "tag": "고병원성 조류인플루엔자"
    }
   ]
