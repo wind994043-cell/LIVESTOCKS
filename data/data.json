@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T06:20+09:00",
+ "updated": "2026-12-21T06:35+09:00",
  "status": {
   "news": {
    "state": "ok"
@@ -12,15 +12,16 @@
    "msg": "KAMIS_KEY / KAMIS_ID 미설정"
   },
   "stats": {
-   "state": "ok"
+   "state": "error",
+   "msg": "URLError: <urlopen error timed out>"
   }
  },
  "news": [
   {
-   "title": "농식품부, 여름철 축산물 수요 증가에 대응해 선제적 공급 확대 및 할인행사 추진",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE84MTItT0g1cXlrVkk5OEp6S1NPYU9DRUlMVlhlNHFiNzRyZkJFTlk3NV94X2Q0dmNlMkd0RDVaSUF1Q2xjZUxCTW1xUlJKNmRMSzB5SXo4WnY1QzltM3BHeXUxLWRmV2wzSVpfSGtpS1ZQUGJGQnBGaUtJTQ?oc=5",
-   "source": "서울Pn",
-   "date": "2026-12-19T00:09:16+09:00"
+   "title": "화순군, 2026년 축산시책 우수시군 평가 ‘대상’ 수상 > 뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5UVktYUnpxNDdqbmFibVVCMHp6eGtHQ3BnRkowQUNMOTdkYm9OUnA4d3B1RmtKdWtrY0xiemFSckVQWUlqcU1IdnBUNA?oc=5",
+   "source": "더코리아",
+   "date": "2026-12-18T23:08:18+09:00"
   },
   {
    "title": "설 명절 한우 등 축산물 수급 안정에 총력",
@@ -35,10 +36,10 @@
    "date": "2026-12-18T18:03:15+09:00"
   },
   {
-   "title": "수급관리 예산 늘렸지만 농가 유인책 안 보인다",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1XcUJjN19GZzJCSnBfdjdYTlE1c190RUIxT2M0b2xIQ0V1VHRxcXFjcFAxbC1NMzkxTXYtSHZtaEdQYmZHSVV3SUtiOHJmWVhHUks2bGVHTWpsRjVnSFdGYXlrVlFMQdIBakFVX3lxTE0wS2JMNUpHSEF3V3RSQmVYTEVSdDluYVJ4MFNraEVGWWdWNnlXRnJyMVgzRXZYUTdyaEJVMUZhTW1ZeHdEOUx1MnlXcDFDSElKTldLRWlleV9vbkNVblBkTUdCUWNUa0pSSUE?oc=5",
-   "source": "농촌여성신문",
-   "date": "2026-12-18T17:29:11+09:00"
+   "title": "“겨울채소, 수요 반영 계약재배로 수급 관리를”",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wU1FLWUJQUDNXbnRLeHF6WVBDUm9nWnRFcnpQTXRYQlhJTDRWTGk2eXVvM0hBWEZ4TUl4Rk1OWXVKUHlIRF9MYkxWZVZjcHZFMmdJWmhnM1JDRDNHZ0xIX1Z1a3NfYUE1T3U4SQ?oc=5",
+   "source": "한국농어민신문",
+   "date": "2026-12-18T18:03:15+09:00"
   },
   {
    "title": "[쌀산업 토론회ㅣ종합토론] “쌀 수급정책 일관성·지속성 확보…소비 확대에도 힘 실어야”",
@@ -71,10 +72,10 @@
    "date": "2026-12-18T13:59:42+09:00"
   },
   {
-   "title": "부울경 축협, 조사료 공동구매 검토",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5DSVBobU9qTzk0M2tsUk1VeVl5WkZuODMzZUpzQlMyMGwzSDhvWldwb2tUWmQ3TzhWOGp1VFY5S2lQU2JXWXBxb0xPeTA2THJ5TnpNV0RTRlRnTzFxUGdGUGVJV3N1TG1DcFRMRERR0gFyQVVfeXFMUHNHZzhxRE5JXzJzYm9pQy1HYjlRX0F3Sm1XOVhGR1BxeU4xRVhNSE1SZC02VW1ISGJ1RUtodURpeUdXMS1tLXllUXVNWHQtNDY2blYwb1dubmdBUDVXNzdiVl9sZUdUWklsdE9TRTR5SldB?oc=5",
-   "source": "축산경제신문",
-   "date": "2026-12-18T13:56:32+09:00"
+   "title": "육계·종계업계 ‘삼중고 직면'...정부 수급대책 마련 나서야",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0weC1INVV5TFpJcVU2UVlFTHgxRE95NWk2MllMYUdSdnVxbjFXcmdYZ2hrVVFxbGNQRTdrVVRqRDNnZlpvV0g2aXAydEdYOU0tc0w2SlVTeFRTbFVEVmhCZ0xETzZ4MHhMSGxVOA?oc=5",
+   "source": "한국농어민신문",
+   "date": "2026-12-18T13:43:16+09:00"
   },
   {
    "title": "한우 무인 급이 AI 상용화 500억",
@@ -119,16 +120,16 @@
    "date": "2026-12-18T09:36:47+09:00"
   },
   {
-   "title": "축산농가 온실가스 감축성과 국가통계에 반영되나",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FTjdVTl9ZbDNaMHF1SFJYUFdkbzFZa21JSFdSampmVXpQdkFIMDRMMmRhcnZtR3NqV3NDT1B6QWNkUUxQM1BuNUdNd0ZiM25wTTNIdjZ3b2xqdw?oc=5",
-   "source": "농민신문",
-   "date": "2026-12-17T17:39:00+09:00"
-  },
-  {
    "title": "전남광주 동계사료작물 38% 발아 피해…축산농가 비상",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vVlFsSVNSU09YcGpzWkZDUGRSQW5WR2x0TXY5WU83eWdnRzViNXVHYmtRYnVQN0dUYWljRGNyWk9MNm1LY2RBdzFPT3NNUmlqVWlIZENUeXFSeGPSAWBBVV95cUxPSXRjdU1ZVXhzenFQMU05M3l5NXhXN3VkUFYyZXJSajlzSldsb19pb3FyWmlpMFZiYjlvMEpBUU9mZ1pRQ050OEV5ZGRacXlEaERIQ1VjNG9NQWkta2hpRHQ?oc=5",
    "source": "연합뉴스",
    "date": "2026-12-17T16:33:55+09:00"
+  },
+  {
+   "title": "고성군 산성마을 스마트축산 ICT단지 조성사업 첫 삽",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE11VVZ0b0NkMVpubGl2dkJySTd3VXBNcnFMWEtwbXlMYjJKSllJYVI1aEIweXJKZThxOUpSZE9MWkg3dUpZdTFST25XRGduUHhuMk1TT1J2dTkyN1h1eTFQanR4aE5hTldFUDVZ?oc=5",
+   "source": "경남신문",
+   "date": "2026-12-17T15:27:10+09:00"
   },
   {
    "title": "축산농가 온실가스 감축 성과 국가 통계 반영 추진",
@@ -163,19 +164,12 @@
  ],
  "disease": {
   "counts": {
-   "구제역": 10,
-   "아프리카돼지열병": 17,
+   "구제역": 9,
+   "아프리카돼지열병": 16,
    "고병원성 조류인플루엔자": 7,
    "럼피스킨": 17
   },
   "items": [
-   {
-    "title": "R] 럼피스킨 '0건'에서 역대 최다..내년 방역 예산은?",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LNE1VSWpFV2RGQjZrNU9zUmtyWHZqNDlhQmtVN0VKME9RMl83UjBpWldhZXV2UUF5Z2xFYzY1LW5zcnEtMnAyM2EwYlBUMWoyZ3doc29GZWgwc3ZWWEx2M3hFenV6VjJ6?oc=5",
-    "source": "안동MBC",
-    "date": "2026-12-19T14:33:56+09:00",
-    "tag": "럼피스킨"
-   },
    {
     "title": "“고병원성 조류인플루엔자 막아라”…정부, 충남지역 방역현장 점검",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KSW52akxnY21jMGdjWmM5LUlKVUx3QnptXzB6eFM2WEVKQ0JqV1RWUnh3T0VqallVdzhWYVZUNzVZclF2QjkwRlhWMzI2Yjc1OHpoaGp6UGlyZw?oc=5",
@@ -184,17 +178,24 @@
     "tag": "고병원성 조류인플루엔자"
    },
    {
-    "title": "ASF·럼피스킨·브루셀라 ‘첫 신고’ 최대 100% 보상",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9vU0FkWFR6ZTlTb2s0WWtFQVgxSkNPUUdOMFJyMTJKSTZVQWh5SFg5Z0laaWg0YlN5SDVQdnVJRDVHV3UyWDhlTnV0Vy03Z3lxQVVsQ3g3UlBGQQ?oc=5",
-    "source": "농민신문",
-    "date": "2026-12-16T17:00:00+09:00",
-    "tag": "럼피스킨"
-   },
-   {
     "title": "소는 럼피스킨병, 표고는 얼굴 크기…겨울 장마에 멍든 농심",
     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBlNHJ4eFV2Q0RDenhVNU13cGcwN1RjaHJkU3EzQlYyb3JTQ0hLd1JoSnZJNmYxYTZhOGRRTVZQVlFIMzk1MUhZNDVQRGxVMjJVS1A2OTZGQm5mNEl6Y25OZnYtZWxtZTR3d2c?oc=5",
     "source": "한겨레",
     "date": "2026-12-15T11:24:00+09:00",
+    "tag": "럼피스킨"
+   },
+   {
+    "title": "R] 럼피스킨 '0건'에서 역대 최다..내년 방역 예산은?",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LNE1VSWpFV2RGQjZrNU9zUmtyWHZqNDlhQmtVN0VKME9RMl83UjBpWldhZXV2UUF5Z2xFYzY1LW5zcnEtMnAyM2EwYlBUMWoyZ3doc29GZWgwc3ZWWEx2M3hFenV6VjJ6?oc=5",
+    "source": "안동MBC",
+    "date": "2026-12-15T09:20:13+09:00",
+    "tag": "럼피스킨"
+   },
+   {
+    "title": "럼피스킨·브루셀라도 최초 신고 땐 보상금 최대 100%",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9fMU5lN0VwNlhPLTF5WDdKV1FrQnI4YUs2dVVtaGp4NUM1NlRZNXdmWXNMaVU0RnlFcWRyaWJlSWhYX0VDdU0yTE9NUC1qSnBmTkk3X2c5OHJNZw?oc=5",
+    "source": "농민신문",
+    "date": "2026-12-14T10:46:00+09:00",
     "tag": "럼피스킨"
    },
    {
