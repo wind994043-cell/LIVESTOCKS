@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T10:45+09:00",
+ "updated": "2026-12-31T10:28+09:00",
  "status": {
   "news": {
    "state": "ok"
@@ -12,11 +12,76 @@
    "msg": "KAMIS_KEY / KAMIS_ID 미설정"
   },
   "stats": {
-   "state": "error",
-   "msg": "URLError: <urlopen error timed out>"
+   "state": "ok"
   }
  },
  "news": [
+  {
+   "title": "축산물품질평가원, 이력 신고 부담 확 낮췄다",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5LblUwYldlVU9BMFg1Y2FnYWRfWldiN2dnLVVldHBCdHZtZVdCLWIzeGlxMXpheEIweWFrZHBIVGtrd2w0TWF1V1ZmZVRmSk1sUHNHUzdNQ08tdzAyMGhXVXZqS2s?oc=5",
+   "source": "보건신문",
+   "date": "2026-12-31T09:02:35+09:00"
+  },
+  {
+   "title": "GS리테일, 축산물 수급 안정 공로 ‘국무총리 표창’...새해 계란 할인도",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1rZkh2Y3pSYXhjcDZWLWdLTDJ2NUR4LXU4ZGxHOFYwREh3OV9QeWFsWWhXMExmdms1Q3d0NzVmZU5pM1FCQ3o3MGRGYklOZDRWMkFpUktWaW5uYktoSFVoRXV5dGlhb2RZd0E?oc=5",
+   "source": "비즈월드",
+   "date": "2026-12-31T01:56:00+09:00"
+  },
+  {
+   "title": "동물복지축산직불제 내년 첫 시행…인증 양돈농가 늘어날까",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1lZHQ1UlJrb25sV2xqYlNEUVc3Q21mRFVBZ2JWbEI1MGoxWkxtSC1ucDYxZG00TndVSTdEcjdMX21UTkxnVk1KVjYtM3IwbGxGNGtUaTRnRlJ3VmtkNWw0VmJR?oc=5",
+   "source": "돼지와사람",
+   "date": "2026-12-30T19:40:23+09:00"
+  },
+  {
+   "title": "[인사] 농림축산식품부",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UMGJNaDFTdy1LSWlmQWhqSmZ6UjlvLWF3emVCMTNDSDdIWjN3bTliaXZLa0FLVHdLZFhtc3RCOEZXYkM0X1VkWS00RVl2dVU5YnptZlRyYUVzWTTSAWBBVV95cUxOSFg0bjROUV9LUXRDTWF2RW5ub3N0V0Q2Rld5cW9qcWRRRFJINHg5QnptRUZvYkpQN2hkZjdHX0pCWDZTdENLUGVVMGxYcUJrYm0zc082NkdYZUYtTnBpWWs?oc=5",
+   "source": "연합뉴스",
+   "date": "2026-12-30T18:43:22+09:00"
+  },
+  {
+   "title": "충주시 \"축산농가 간 모임 금지…구제역 방역 강화\"",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54dVZzdVRhRGRvWTJnUENJaWFTYzhrcFBtdHQxcHdqbEpPUTQ2M3lBWGZYbjRwOUdyZURFQ2lOSXJ4TGhBampnU2V3R1RNaXhEQTBGUDVWUmhTbmvSAWBBVV95cUxPTlJmRks0V3JZaHo2MmRVd05XdVFTNTFnYnhGanF6SW1hYmlvUFNZZkJfdEFGM0VQWmx0STFvekxzdHk2aTJlMldOU1JoMkhVX0pyVDBXeEJOeXRsTm5MbWg?oc=5",
+   "source": "연합뉴스",
+   "date": "2026-12-30T14:33:08+09:00"
+  },
+  {
+   "title": "GS리테일, 축산물 수급 안정 기여…국무총리 표창 수상",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QOWpSSXU3UVVBYkhscDlDbldfV2FJMGJXVU5XaE9DQjh6Vl9jbXYyd2JEUl9pRXdtMzNCQTdkaGVnZkxHd1pHb2pSUXhIRTExWk1jMl9iVGpiN0lXRHZTLVdxMVNqNjNGdTBBUHNzM0Y?oc=5",
+   "source": "스마트경제",
+   "date": "2026-12-30T13:25:00+09:00"
+  },
+  {
+   "title": "GS리테일, '2026년 미래축산 선진화 유공' 국무총리 표창…축산물 수급 안정 기여",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9pQ1N0NHh1dGpzLTRiaHNpOF9XTmFJbWt2eS1Dam16SEJ2V3JDNWtaM2c3dWllN0lsQ2VMZEJiZDZfWi1Qd1IzRllaZkZ6dw?oc=5",
+   "source": "전자신문",
+   "date": "2026-12-30T13:19:10+09:00"
+  },
+  {
+   "title": "K-축산, 대전환으로 미래 열자",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1YZk1BVEVjblBDMFNwMGlDWGZkemJHY2F0LUNZUVcxVHdkMFRxUWVWUzkzU2M2cGhNaVNxY21kZ19UZTZZcExadW9lSlJKNF9BVnNNV3NobUJRaGN6T0tGVFdiY3FpVnRa?oc=5",
+   "source": "축산신문",
+   "date": "2026-12-30T11:35:45+09:00"
+  },
+  {
+   "title": "축사 냉방·악취 저감·한우 개량 공로…축산 유공자 7명·1개 단체 포상",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwN21RZ1ctTWtGUXZ2MHV0QlNQZ0pFbFRfMFVaNENmMUc0OEtyWkNDMFdlMjJsUWFLRE5JOThxZWRLNU9qU3pYZ3NzQ1Brb1JodWVNNHNJcmluOTFUb3liVDlJZ3ZHUU8wb01NQ3FB?oc=5",
+   "source": "한국영농신문",
+   "date": "2026-12-30T11:24:38+09:00"
+  },
+  {
+   "title": "GS리테일, 축산물 수급 안정 기여 공로로 국무총리 표창",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5URFJOU1dSUmpoRElOTHVPYVF6ZG5Mck5RWDVrWUpyZ3NnaEZDWnVCclN0WmxqcTRmTDNxekNaR2hoUQ?oc=5",
+   "source": "브레이크뉴스",
+   "date": "2026-12-30T11:08:00+09:00"
+  },
+  {
+   "title": "GS리테일, 축산물 수급 안정 노력에 ‘국무총리 표창’ 수훈",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE56eE1NMVlTaHJHRVZ4cENkWWpza2dWY2N0My1tZ0U3R0lyZndSVG56azlmQkpTSmRiaWNFZ2hJQ1gxelNyVWVwTWNVTXlBYW9MV0o2Sk1lelVEcjk1TENwQmluY21GZTBkUzljOA?oc=5",
+   "source": "ER 이코노믹리뷰",
+   "date": "2026-12-30T10:54:44+09:00"
+  },
   {
    "title": "GS리테일, 국무총리 표창 수상…\"축산물 수급 안정 기여\"",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5nclk1M2xFQTY5VEo5eVE3V0FwdUJpeDhHM1cxZjRfdUdzTmRSTERWVzhSUWEtb3hQNlcxZi1NMExENHRCYlZTOWFtSXJVWnlYN3ZrTnNmejNKLVRWU2pYcktWUFlPcHlWX2fSAW9BVV95cUxNZ0h1Q3ZVUXJHUTJzWWdieUcwVktDTWR3c1NwajVwYlptbG45ejA1Z2gyUXh4bGZkRUtMc1EwZ2hjUmxwLU1SeWVWYzZ0WjZlWkp3UU9zc0Zac0U3S3ptdFQ3TUs0UW8yaHhJdm0zWUU?oc=5",
@@ -49,7 +114,7 @@
   },
   {
    "title": "축산업 혁신·지속가능한 발전 이끈 유공자 정부포상",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE85X3UyaE56TllfMi1TYkFaZXFGbDQ0VmFBbTB5cHAzZkhpRm5YRGlwVlFqd2xzakdyR1Rfd0FFVE5sVWxWQUo2U1M5dkk4bS04TFBta2ZBZHowcTRfWGFIb3ZCWHhtcVdk?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE00RHZuRFRzejlLTzFvUU1CaXBLaDVEbnppOHRrdVpSMzhXMnFqenZnR19XRllLdnhlS21JQ0lUck95ekpvaFhBdkxYbDFpb2NNendHenFHSXd2c0JTb1N4MEN1Yw?oc=5",
    "source": "축산신문",
    "date": "2026-12-30T08:55:12+09:00"
   },
@@ -72,8 +137,8 @@
    "date": "2026-12-29T21:47:00+09:00"
   },
   {
-   "title": "정부, 축산농가 모임 제한 법제화 추진…임차 차량 GPS 의무화도",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CUWFGMjVuMlRqRlZLdjRLSlowV0pFV2Q1T3JMbk1yU0t6U3IwSzBZOW5MVUt3OU52WmY1aWhFOEd0YmFjR0d2b1lSTzlGNm5nSmU2QUxac04zVUU5eExzQVFR?oc=5",
+   "title": "정부, 축산농가 모임 제한 법제화 추진…임차 차량도 GPS 의무화",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BblcyLUdzaFZSRUlLUVhvbThxdmgtRV9aQUJXb0pYYWRNRWV4ZWpyNkZmdlh3N1cwTW45U0RBQmdIWXBYbHpoVUtNZU1vYk8wTzZUNTNKUXlMMGVXZGtQeVBJLVo?oc=5",
    "source": "돼지와사람",
    "date": "2026-12-29T19:37:14+09:00"
   },
@@ -90,93 +155,20 @@
    "date": "2026-12-29T17:02:29+09:00"
   },
   {
-   "title": "기후위기 대응·악취 저감·한우 개량·유통 혁신…미래 축산 이끈 주역 8인·단체 정부포상",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1kWndmODBCYkRUUmdZVmE3YmNDNTRHVE15M2ZSMGM5WU1UZ2kzSGw1TDJSa3lIQWwzcjBNUTNnYTc4dUpGNzNZc042WWFldTVxNWtGMU4xeklTalBSZzNleGlHNVpsd0U?oc=5",
-   "source": "푸드아이콘",
-   "date": "2026-12-29T15:55:00+09:00"
-  },
-  {
    "title": "“시설 현대화부터 한우 개량까지”…‘축산 선진화’ 유공자 7명·단체 1곳 정부포상",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yZl83V2lqQnM4MGZYdEtiSXVTRTk0YkxMV3cwVFBMZTQ5QXEtZ0VnREdoQ25wQ000VXpYdjNEdXZvaWdtOHFhdG5vUUNsWmtzNDFkMmFUSEFXQQ?oc=5",
    "source": "농민신문",
    "date": "2026-12-29T15:06:00+09:00"
-  },
-  {
-   "title": "경남도, 축산시책 우수 시군 6곳 선정... 합천군 ‘최우수’",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9RYl9GYzBzVGEwdENBU1ZiQXF1c3lfdWRjekxSb2ZBQ0Mxb0ZFRTh0QW5Fd3hEdkNxVngtQ2F2NG9SVVBvWUhJT05LUktuTHVaYUllN3p3czI0ZWY3RFcyWWhPcy1zNHFN?oc=5",
-   "source": "축산신문",
-   "date": "2026-12-29T14:24:13+09:00"
-  },
-  {
-   "title": "미래축산 선진화 유공 정부포상…박종우·심창섭·정윤섭 대통령 표창",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRVmlHT2VNZERvZHNsZzQzMzA4eUZyWWZwekNTT1FXVzJYVDBGUTdQYVk4NjZ3TDVHbDI1NmVFZTJOc1F3NU5vLTRhYXI4MmFWeWFRVmJuTHZ5aWpxY1lpbm5wUXFLdVlWQjk2Mg?oc=5",
-   "source": "한국농어민신문",
-   "date": "2026-12-29T14:00:00+09:00"
-  },
-  {
-   "title": "2026년 미래축산 선진화 유공 정부포상 전수식",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FM2ZwaXVOOUU5TGNpQ0ZmbDdTYW9MMkxwMlMwdzk0bDVTQlRGTlFjVmQxcFI4NzVzc1dzZFZETG83ZjRHRXVOTW9pdmV6Z0FUelhieUFZbVNIWjTSAWBBVV95cUxPbkUwZDJrUk9pYVJWOURDZDBHRWxOQ09fc1RHUHlrcGFtQVVNOWVqUndEeS1MLXU1MWpsZ0hWRWV5TmdnWDVhSW9jNzBmdkpFaTdyMW9iOFh6OElZbE03SUw?oc=5",
-   "source": "연합뉴스",
-   "date": "2026-12-29T13:30:03+09:00"
-  },
-  {
-   "title": "미래축산 선진화 유공자 8점 포상…축산업 경쟁력 강화 기여",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBvZVVkc3VhaWtkVHpJbDBTeHRwOEdVLVdOVWNKZkNOcGdxa2lZTlg4eFlsM2VzZzBkNVBGSTBCRzJpWjdTeExiNElIcWdHWU5qUjhXOW5McW9Hb3QycWFWTmJEUVRCcThhMDF4NnYzaTFqM1M3OG1XU9IBeEFVX3lxTFBvZVVkc3VhaWtkVHpJbDBTeHRwOEdVLVdOVWNKZkNOcGdxa2lZTlg4eFlsM2VzZzBkNVBGSTBCRzJpWjdTeExiNElIcWdHWU5qUjhXOW5McW9Hb3QycWFWTmJEUVRCcThhMDF4NnYzaTFqM1M3OG1XUw?oc=5",
-   "source": "뉴시스",
-   "date": "2026-12-29T13:30:00+09:00"
-  },
-  {
-   "title": "박종우 한돈협회 지회장 등 3명 ‘미래축산 선진화 유공 대통령 표창",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9xbHVPLXBsZnVHMjhUR1ZGTVpXbUZEb01aUU5QaExmQ2xZZkI1SldfeTYyMUlnQVRUZmNjeTREUTYxZlhZQ1FjaVoydVZvcXhUMlE0dFY3bUlTRWRQYUlmVW1ST0Jkb1haSl9jei1B?oc=5",
-   "source": "식품저널 foodnews",
-   "date": "2026-12-29T13:19:55+09:00"
-  },
-  {
-   "title": "농식품부, 동물복지축산 직불제 시범 사업 추진…소득 감소 보전",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SUVkxMnIwNXBFOVppWGdZcjJobjZ0b3ZPQUVZd1B2Y182djZKTFItMS02OUp0WFB1akNkS0wtMTkyQ2poWl93ZzlybTRFcEY3OU5xal83V1dTNGPSAWBBVV95cUxQZzg0eDk0UHlWejIwR0xqcVZ6SE9MbzRON3dRRUx5YzhaX2dtazRGaUs3YndlV1k1YU5wQ2d5TlQ5akp4TXJnWkNWaDNQM3h6S2J4RHQ2LXF3R1pzMWtnMk4?oc=5",
-   "source": "연합뉴스",
-   "date": "2026-12-29T06:00:13+09:00"
-  },
-  {
-   "title": "한우협회·나눔축산운동본부·롯데GRS, 연말 맞아 '사랑의 한우 나눔' 실천",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGekdhNTFHTHhqRGw2ZFFBU2NXQlJxN0Nycm5vY290TGh6Rm1Ndm80UThEVlpfQ3ZNSUk0RnFwdmF4YU83Q0h2WTl6Mkk0UWh1Rk9ERU9UT3J2RkJ3MUlySHJkS2d2OW1BX1h2YkdB?oc=5",
-   "source": "팜인사이트",
-   "date": "2026-12-28T20:49:21+09:00"
-  },
-  {
-   "title": "친환경축산협회, 방목생태축산 교육·토론회 개최",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40VThOamI5VDRnaWVvaFBjc2ZvVWREclU0Ymk2Wl9uZnViVG9KNGtVOFdVbktYdXFzSkFnUW5ma25DV1Fpejh4V09aVF9mc0ZieE1sLVZWUjA2WHpBak0zZGp3NVNlUlc1YVdHWA?oc=5",
-   "source": "한국농어민신문",
-   "date": "2026-12-28T18:17:21+09:00"
-  },
-  {
-   "title": "산청군, 경남도 축산시책 종합평가 장려상 수상",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qOU1TOU1aR2pfYzg5R0xLUG14VmpfQnBEQlVKdHdFQk9zeDNOWndKQkpnVnl1YnJzdE05TUx2cVdLMnp5VXJpcGtDQVNMOTB0X3VvY0NieHZ1VW8?oc=5",
-   "source": "연합뉴스",
-   "date": "2026-12-28T16:52:02+09:00"
-  },
-  {
-   "title": "농장서 영상으로 가축 경매…축품원, 해외 축산물 거래 동향 분석",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1TLUJkZTR6Z1llckRiSTI5ZVM5Y0w3UWgyRjNXM0xiQ25SdDduVTV6dzhqbHNySTlxMDZxYnlGeEMtbkRyazJfV05tNDVWZnBNLXpscjQ4V2hDdjk0UURoNnV4Q0xKQQ?oc=5",
-   "source": "푸드투데이",
-   "date": "2026-12-28T09:08:16+09:00"
   }
  ],
  "disease": {
   "counts": {
-   "구제역": 12,
+   "구제역": 13,
    "아프리카돼지열병": 9,
-   "고병원성 조류인플루엔자": 8,
+   "고병원성 조류인플루엔자": 10,
    "럼피스킨": 9
   },
   "items": [
-   {
-    "title": "청주·충주서 구제역 추가 발생…방역관리 강화",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wSUppRS04U2ktcDN1NkI1VHVjdGdTWTg3SWgwanc1VU1yZk1nVEZ4NGpkazZ1OGJCbmYyNjBFc0tsU3JhNldPclBGUmRmVTUxN0FqMUtyVkJYX3ZnN2FmNjltZllTdm5P?oc=5",
-    "source": "축산신문",
-    "date": "2026-12-28T08:52:34+09:00",
-    "tag": "구제역"
-   },
    {
     "title": "경기도, 고병원성조류인플루엔자 백신 전문가 특강…방역 역량 강화",
     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPb251LWxPZjMyakdHWlRwX3VOREFCczZDWS1nREE0aExkaXF6a0pWeFdUMWdPcUZON3hoV0ZMSkx6Z08yZDJGbHA0X0RvV2lhNUtVeUtJOFlrbW1INWk0WjJCc3pZSHpoV3lIX2VBczlNUC10M0tXd0paQkZ2dUNOdmJiQnk?oc=5",
@@ -189,6 +181,13 @@
     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2QmlPcWE1eUJOX3ZwRmNJZ09oazI2M1A0Mkx5RnNJMU5tZzk5dVhkSlc0TXptUXdsak8zQlFYVmZ3aE5VdVctb3A5Zl81M3RSTllzZVBJRGx1bUIyd3NVUnpuOWctRHM?oc=5",
     "source": "연합뉴스TV",
     "date": "2026-12-25T21:40:00+09:00",
+    "tag": "구제역"
+   },
+   {
+    "title": "충북 청주·충주서 구제역 추가 확인…양성 151두 확인",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xSVF1OXBsQkJWcjdaSjJRSkNnd19wMHFoRWExY2tXQnBOVmRGZ1RwYlk3QnZreUE4VWo0WnRKZWN0cEtMSnBVMFgtZ1dsa3pBMTNnb1ZVRlJ2S0HSAWBBVV95cUxOTWxYWVJfcUk3UE53SS05WEptQmE3eGdLb3FtMS1sZFh6Rm0xNGROOUZhbkRuSThpMFlkcjZQNmhVOUJfU05zMlBXTzZrZmtVU25rOE5hN2l4N2JPUnh6cXY?oc=5",
+    "source": "연합뉴스",
+    "date": "2026-12-25T20:06:41+09:00",
     "tag": "구제역"
    },
    {
@@ -241,6 +240,13 @@
     "tag": "럼피스킨"
    },
    {
+    "title": "반크, 법령 속 ‘아프리카돼지열병’ 명칭 바꾸기 촉구…28곳 개선 요구",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9uM25oY2s4Vi1KUkJzRl9iQTdmWUVqcEVUSE4wXzFyUHB0Q2w0RTJhUGlCd1dXMWx3bDAybmpET2xQU2lSdDFYdXpjWTVpZ1pqQW5zd1JIS0RjNXAtcHk4S0k1VlhmdHQt?oc=5",
+    "source": "한국NGO신문",
+    "date": "2026-12-11T17:00:00+09:00",
+    "tag": "아프리카돼지열병"
+   },
+   {
     "title": "경기 여주 산란계 농장서 고병원성 조류인플루엔자 확진",
     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1nWi00cmFXQmdDcWl5clRCS3M1cmt6N3RkNVVUc2Fxa3R5LVB2SU8ybHNvbGNvckwxeVMzdTE4ZldtWTI3eXRYN1phQ1Y2UXh1UU1LQVM1SVdYMHpINWhNanlkaldMSVk?oc=5",
     "source": "연합뉴스TV",
@@ -274,13 +280,6 @@
     "source": "돼지와사람",
     "date": "2026-12-10T17:00:00+09:00",
     "tag": "구제역"
-   },
-   {
-    "title": "반크 \"국내 법령 28곳 '아프리카돼지열병' 명칭, ASF로 고치자\"",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BUi1ITFluVE5CY2hQUmw5b3ZRODladW0ydER2VVBndVVOX3Zub3JrZXRzRWNBTmlZeVRPZXM1NmNQdGdINHJmNUVFOGl1SDJlSVR0R19zSHRweVHSAWBBVV95cUxPS2dGdHI3TVBGVzdXZE9TOGZ0bFBMTU5IUnhuRVJvUVYzS2sxNlJPWTMxNGhKa1pyTVg4N196UThXRmFVR1ZSNWd1SzQ1NlJvLW9LRUdJbUw5a0duckk2dmI?oc=5",
-    "source": "연합뉴스",
-    "date": "2026-12-09T17:00:00+09:00",
-    "tag": "아프리카돼지열병"
    }
   ]
  },
