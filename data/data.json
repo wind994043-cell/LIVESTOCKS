@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T10:28+09:00",
+ "updated": "2027-01-01T10:46+09:00",
  "status": {
   "news": {
    "state": "ok"
@@ -12,15 +12,46 @@
    "msg": "KAMIS_KEY / KAMIS_ID 미설정"
   },
   "stats": {
-   "state": "ok"
+   "state": "error",
+   "msg": "URLError: <urlopen error timed out>"
   }
  },
  "news": [
   {
-   "title": "축산물품질평가원, 이력 신고 부담 확 낮췄다",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5LblUwYldlVU9BMFg1Y2FnYWRfWldiN2dnLVVldHBCdHZtZVdCLWIzeGlxMXpheEIweWFrZHBIVGtrd2w0TWF1V1ZmZVRmSk1sUHNHUzdNQ08tdzAyMGhXVXZqS2s?oc=5",
-   "source": "보건신문",
-   "date": "2026-12-31T09:02:35+09:00"
+   "title": "[신년사] 박수진 축평원장 “연내 소 등급판정 전 물량 AI 적용…축산유통 디지털 전환 가속”",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ERDJuNFVMRzZuaVAtYVJuYUxELVdGQ0RTRWhxajhadFlITURFUUh0LTUwSXJDWnp5WEZmSFliSWZjd0FBSzNCa0lVYjN1R0V6WE04MEJ5YUhEbzNGSGFCNlMwNlNnSlU?oc=5",
+   "source": "푸드아이콘",
+   "date": "2027-01-01T00:00:00+09:00"
+  },
+  {
+   "title": "가격, 농산물 내리고 축산물 오르고",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9hUEctdnkzNEtXTHJYVEZHREpDNVd3dzhsNEJwZGQzLVpTdmY4SWhnSU9oeG1Kd2hQLWoxd3lfRzNweVNXUXh6MHFpMFdfdFlWaF8yQXF4a0h0UVU5SS0zbXNXR2dZa191eFE?oc=5",
+   "source": "대한급식신문",
+   "date": "2026-12-31T19:51:16+09:00"
+  },
+  {
+   "title": "[인사] 농림축산식품부(2026년 12월)",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9NNlBuWE5nc250empoV0dOVWVzeDlMOFFBeV9MbEtfRm9jQ0h3VFloWHdwdUlLcndzS0hVblNwZEhyUnNzdmVnVUtoUjd1SkNJSlNUcjlOdXBVTEdOaXR0UTM4N3hOZkNvcVExMnpB?oc=5",
+   "source": "팜인사이트",
+   "date": "2026-12-31T13:30:00+09:00"
+  },
+  {
+   "title": "[2026 농축산물 물가 결산] 신선식품 7년 만에 최대 하락…수급대책도 가격통계도 숙제 남겨",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9uTXl2NUdoUEM5emdNcEhZQ3J2bmxmZ2Q5N2NmMnlVTGcwUnU5MVUxa0J1RWdJemhiREtyNHJfZHkyVFdFYUdzVjRDZnA0cXZoSWZ6NzdTODg1QUJCMC0xWVRZTXZpNjYxTFBPZmRn?oc=5",
+   "source": "팜인사이트",
+   "date": "2026-12-31T12:18:00+09:00"
+  },
+  {
+   "title": "‘동물복지축산 직불제’ 시범 사업 추진",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBtSlJrZlJ2dEdFQ0VEekV6R1lEbGpBU0l1a3Z1U1FsWi1qYjBOQnNmR1RvX2RWMGhSR1ZHVXExcDZGYzJnU0NzSlNFN2xVZHd1RzdSLXlJUmRXbXNJOXhqWEctbmtPcWlXNFZZWXdR?oc=5",
+   "source": "농업인신문",
+   "date": "2026-12-31T10:54:37+09:00"
+  },
+  {
+   "title": "서귀포시 새해 축산.동물복지 사업에 141억원 투입...청정 축산 경쟁력 높인다",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE41WVh1YmZTVUwxNVozc2pfeEUzNE1HUVotdFVfbmx2bU9UNUExaTcxSHJwVEc4d3cwd0FLelZhR1N4ZjV1Z0VNNmU1RXZTVEJUM2NGaXVCTnI4eFM3Vy1uOC16TEY1NHFsWGdXejNhOVNwSDA?oc=5",
+   "source": "헤드라인제주",
+   "date": "2026-12-31T10:21:55+09:00"
   },
   {
    "title": "GS리테일, 축산물 수급 안정 공로 ‘국무총리 표창’...새해 계란 할인도",
@@ -41,10 +72,22 @@
    "date": "2026-12-30T18:43:22+09:00"
   },
   {
-   "title": "충주시 \"축산농가 간 모임 금지…구제역 방역 강화\"",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54dVZzdVRhRGRvWTJnUENJaWFTYzhrcFBtdHQxcHdqbEpPUTQ2M3lBWGZYbjRwOUdyZURFQ2lOSXJ4TGhBampnU2V3R1RNaXhEQTBGUDVWUmhTbmvSAWBBVV95cUxPTlJmRks0V3JZaHo2MmRVd05XdVFTNTFnYnhGanF6SW1hYmlvUFNZZkJfdEFGM0VQWmx0STFvekxzdHk2aTJlMldOU1JoMkhVX0pyVDBXeEJOeXRsTm5MbWg?oc=5",
-   "source": "연합뉴스",
-   "date": "2026-12-30T14:33:08+09:00"
+   "title": "해남진도축협, 축산기자재종합물류센터 준공식 성료",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ZTEJCdVRES0pqTGw0eGJxWjZ2cXBGUEgtUHZpMDNMNEFLZ09wbE40SWFQcVpFeXdkRFE2TVAycTk5Q2l6S3M2QS1FQWd1WWc4Z2ZOQy1vQUxLVWNpWl9JR0hEbVZGWWtSLWc?oc=5",
+   "source": "농축유통신문",
+   "date": "2026-12-30T16:05:56+09:00"
+  },
+  {
+   "title": "농협축산경제, ‘제9회 청정축산 환경대상’ 15곳 선정",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qWE4wOGJWQlBGVHYxU0dPNzU1aXlrakRVM3lMY2lTUk85ZERmcnVrVmN6SHhWcnotYlk3SkZEc1JLNHFqRVJLdjdoekJhWWZILVZxZGtOVXhZSXBXQlRHekJxbkJQdG5jWkVlQg?oc=5",
+   "source": "한국농어민신문",
+   "date": "2026-12-30T14:26:44+09:00"
+  },
+  {
+   "title": "GS리테일, 축산물 수급 안정 기여 공로로 국무총리 표창 수상",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFByYkctRG5uNXQ1Q1RVN3cwbHNaUEVMYzd6bnhmdjlkV0FydEFDVXIzLWdTWUlvRFhEbmRORDJHbHRZeC1TWFFTWW50UUtfbmJNUTh3R3VmUmZCaS1GdXdoT0xsUG1uWWRkWGc?oc=5",
+   "source": "퍼블릭뉴스통신",
+   "date": "2026-12-30T14:06:21+09:00"
   },
   {
    "title": "GS리테일, 축산물 수급 안정 기여…국무총리 표창 수상",
@@ -83,6 +126,12 @@
    "date": "2026-12-30T10:54:44+09:00"
   },
   {
+   "title": "GS리테일, 축산물 유통 개선·가격 안정 기여…국무총리 표창 수상",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1SQkpTLXBHd0FheHBoVE9URG9HWTdyVlRjMEMweHZUM2FiVFdCREdEOWRka2dyM2FIRkh4bzVVdWNqbE9aZXR0Ni1fRnFiaGF0MkNSYTVlaUFqUDhYVmQyNUY3ZlRaakFucGlNc0V5cw?oc=5",
+   "source": "이코노미사이언스",
+   "date": "2026-12-30T10:52:27+09:00"
+  },
+  {
    "title": "GS리테일, 국무총리 표창 수상…\"축산물 수급 안정 기여\"",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5nclk1M2xFQTY5VEo5eVE3V0FwdUJpeDhHM1cxZjRfdUdzTmRSTERWVzhSUWEtb3hQNlcxZi1NMExENHRCYlZTOWFtSXJVWnlYN3ZrTnNmejNKLVRWU2pYcktWUFlPcHlWX2fSAW9BVV95cUxNZ0h1Q3ZVUXJHUTJzWWdieUcwVktDTWR3c1NwajVwYlptbG45ejA1Z2gyUXh4bGZkRUtMc1EwZ2hjUmxwLU1SeWVWYzZ0WjZlWkp3UU9zc0Zac0U3S3ptdFQ3TUs0UW8yaHhJdm0zWUU?oc=5",
    "source": "머니투데이",
@@ -93,12 +142,6 @@
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBueG5uWF8tMlYtZlM5bWxHMmpoOEJ5MHk0NGNJb2ExTEswQkE5ZjJZSWJZQUhZVUJ5QlF5cGNaMHpCd0JpVjMyUWs3dnhMWnRVcmlHSktiY3VfcGhEajFYNlhqNXlFRzVneG1B0gFvQVVfeXFMTWt6V2ZhbWEwZDVnU0lZeVRqbW5BS01fR2xKczA2eXNrdGVNc3JXT1RHeGVldF92ei0zdExxUFhVblZOckU0dVZuZHk4X1k1WF81YllkTExRVFVoSG1BcjdDdFVQTzdMVllDcGV3aUxJ?oc=5",
    "source": "뉴스로드",
    "date": "2026-12-30T09:30:00+09:00"
-  },
-  {
-   "title": "[유통街] GS리테일, 축산업 선진화 공로 ‘국무총리 표창’ 수상",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwTlRKSnU2bkJkRG9pcU05bGFwUEhiU0NabDBNaUNkbDQ1cmRuV3lQdjdMekcwVTYxVWlOSlRDM2JnNnBpYVh6WVFzV1pfSXV0YnhtZ2xkZjM0bS14Y3dfZkc0eGrSAWhBVV95cUxOWnNwaGhHZGwxZkZqdmZNTFFVMUV1MXBWMUtMaEdMWDZYa0R5WkhYeHhMejVDVm81Tk1DNkRaeWdQRmpQcV90bFV5c3ZFcFVaRnk5UTdyWVlrQy04cnM4NG9jdDF1TmllWQ?oc=5",
-   "source": "경인방송 뉴스",
-   "date": "2026-12-30T09:29:39+09:00"
   },
   {
    "title": "축산물 수급 안정 기여…GS리테일, 국무총리 표창 수상",
@@ -117,58 +160,23 @@
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE00RHZuRFRzejlLTzFvUU1CaXBLaDVEbnppOHRrdVpSMzhXMnFqenZnR19XRllLdnhlS21JQ0lUck95ekpvaFhBdkxYbDFpb2NNendHenFHSXd2c0JTb1N4MEN1Yw?oc=5",
    "source": "축산신문",
    "date": "2026-12-30T08:55:12+09:00"
-  },
-  {
-   "title": "GS리테일, '축산물 수급 안정 기여 공로' 국무총리 표창 수상",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iNV80QjhENnEwd3h5WU12WEgxRkc1b1pBZDBtTGRzejNBWlAzUXFJMWhwWDlqMjRWY0NjMEVpMHNnWUJKemFMUWJfMl84bTZVV3NBcklmYm9MUTDSAWBBVV95cUxPVFRTcWd5ZE83ZkZ4STZkU2I2OW9sdnR2bWkxdU5vS21Na1R5V3UtQlFCRF9DMkY0NTFtWUtCdUpkQWRLaXNYRE1rajNVYnQxTkZpR2o5Z0xfc09FMXBvNG4?oc=5",
-   "source": "연합뉴스",
-   "date": "2026-12-30T08:32:46+09:00"
-  },
-  {
-   "title": "GS리테일, 축산 정책 공로 국무총리 표창…계란 연중 20% 할인",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1uLThCRzZmbVMwTWg4M2RqZ3kwT3VQeTVLNmlXSEViRWxGclhTV1dOcVN3UGFuS1d2M1QxaUdPdTNzX0l1aHdCaENDb3hPbWthdjZZYlptVjI2d3p3?oc=5",
-   "source": "뉴스핌",
-   "date": "2026-12-30T08:12:00+09:00"
-  },
-  {
-   "title": "가금 이력신고 시간 51% 줄였다… 축산물 수급관리도 데이터로",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhREpQaWZFUmpfalA2OEM4V0QyM3FDMWNXb2RjcVF0dHBoLWc4SmRmNmZ5TXNaTms0TlQtcHF4OVQ5RGZDVkNFVlIzMWhKeDdpdnVkY0lieTFjUlFqRTExYkhCdm1YTFFMTXFNNw?oc=5",
-   "source": "푸드아이콘",
-   "date": "2026-12-29T21:47:00+09:00"
-  },
-  {
-   "title": "정부, 축산농가 모임 제한 법제화 추진…임차 차량도 GPS 의무화",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BblcyLUdzaFZSRUlLUVhvbThxdmgtRV9aQUJXb0pYYWRNRWV4ZWpyNkZmdlh3N1cwTW45U0RBQmdIWXBYbHpoVUtNZU1vYk8wTzZUNTNKUXlMMGVXZGtQeVBJLVo?oc=5",
-   "source": "돼지와사람",
-   "date": "2026-12-29T19:37:14+09:00"
-  },
-  {
-   "title": "[구인] 케어사이드, 축산영업·마케팅 총괄 수의사 채용",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJeUZQUkh2MTNOSTJVUnJrR2NPc0xCaFRFSm1IZGpCUGlTRTh5SzhmRGo3a29RdUZKRmRRTGVzeERXUVVzQllPUklPcEk2TEE5akkzMURrak9KTWJZTUpPR3Z3?oc=5",
-   "source": "돼지와사람",
-   "date": "2026-12-29T19:18:23+09:00"
-  },
-  {
-   "title": "축산물품질평가원, 하림과 민관 ‘API 연계’...신고 시간 51% 단축",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyYnhKelkzRHhvdGhhR1lNZGxFQmFiQk1CcUE0NzFDV243Y0J6T1dVLU5QVkRkY3owckM4cDJzeXRRbGpDZUdFRnRnR0tpQUhFUWluZ1RlYmtJcS1iZXNXRVM2SDQyOUpxNTdPcQ?oc=5",
-   "source": "농수축산신문",
-   "date": "2026-12-29T17:02:29+09:00"
-  },
-  {
-   "title": "“시설 현대화부터 한우 개량까지”…‘축산 선진화’ 유공자 7명·단체 1곳 정부포상",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yZl83V2lqQnM4MGZYdEtiSXVTRTk0YkxMV3cwVFBMZTQ5QXEtZ0VnREdoQ25wQ000VXpYdjNEdXZvaWdtOHFhdG5vUUNsWmtzNDFkMmFUSEFXQQ?oc=5",
-   "source": "농민신문",
-   "date": "2026-12-29T15:06:00+09:00"
   }
  ],
  "disease": {
   "counts": {
-   "구제역": 13,
-   "아프리카돼지열병": 9,
-   "고병원성 조류인플루엔자": 10,
-   "럼피스킨": 9
+   "구제역": 14,
+   "아프리카돼지열병": 15,
+   "고병원성 조류인플루엔자": 9,
+   "럼피스킨": 6
   },
   "items": [
+   {
+    "title": "아프리카돼지열병(ASF) 방역대책 추진현황 261230 18시기준",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSFVKTlZoUUdvVlJ4Y2RBM1NBNGZZc29EdTh1LWZqbFpXR0hURWM5Q3ZLQ2NhRU1EMk44QzV5VmRpWW43UDNlNm96MTZLZXdXWkUxaXlHWkIwSHQyaV9yVXJmV2FLM1VmUnZsRWhBRmlSUTRiWFcwVVVaWnRtYlk5emYtN20?oc=5",
+    "source": "경기도뉴스포털",
+    "date": "2026-12-31T09:44:08+09:00",
+    "tag": "아프리카돼지열병"
+   },
    {
     "title": "경기도, 고병원성조류인플루엔자 백신 전문가 특강…방역 역량 강화",
     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPb251LWxPZjMyakdHWlRwX3VOREFCczZDWS1nREE0aExkaXF6a0pWeFdUMWdPcUZON3hoV0ZMSkx6Z08yZDJGbHA0X0RvV2lhNUtVeUtJOFlrbW1INWk0WjJCc3pZSHpoV3lIX2VBczlNUC10M0tXd0paQkZ2dUNOdmJiQnk?oc=5",
@@ -181,13 +189,6 @@
     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2QmlPcWE1eUJOX3ZwRmNJZ09oazI2M1A0Mkx5RnNJMU5tZzk5dVhkSlc0TXptUXdsak8zQlFYVmZ3aE5VdVctb3A5Zl81M3RSTllzZVBJRGx1bUIyd3NVUnpuOWctRHM?oc=5",
     "source": "연합뉴스TV",
     "date": "2026-12-25T21:40:00+09:00",
-    "tag": "구제역"
-   },
-   {
-    "title": "충북 청주·충주서 구제역 추가 확인…양성 151두 확인",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xSVF1OXBsQkJWcjdaSjJRSkNnd19wMHFoRWExY2tXQnBOVmRGZ1RwYlk3QnZreUE4VWo0WnRKZWN0cEtMSnBVMFgtZ1dsa3pBMTNnb1ZVRlJ2S0HSAWBBVV95cUxOTWxYWVJfcUk3UE53SS05WEptQmE3eGdLb3FtMS1sZFh6Rm0xNGROOUZhbkRuSThpMFlkcjZQNmhVOUJfU05zMlBXTzZrZmtVU25rOE5hN2l4N2JPUnh6cXY?oc=5",
-    "source": "연합뉴스",
-    "date": "2026-12-25T20:06:41+09:00",
     "tag": "구제역"
    },
    {
@@ -219,10 +220,17 @@
     "tag": "럼피스킨"
    },
    {
+    "title": "고흥 오리농장서 조류인플루엔자 항원 검출…고병원성 조사 중",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9JZVdld2dsYkxyLUFRLVRUZF94SDc2c0loWkdpUXFJYnREUC1yWHU2bkRTd2xOd3llX3drTHZXc2pGNVhHOWJlT2s3YjBpNUtBTkJTQjBkQzNSSFE?oc=5",
+    "source": "KBS 뉴스",
+    "date": "2026-12-22T17:00:00+09:00",
+    "tag": "고병원성 조류인플루엔자"
+   },
+   {
     "title": "“고병원성 조류인플루엔자 막아라”…정부, 충남지역 방역현장 점검",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KSW52akxnY21jMGdjWmM5LUlKVUx3QnptXzB6eFM2WEVKQ0JqV1RWUnh3T0VqallVdzhWYVZUNzVZclF2QjkwRlhWMzI2Yjc1OHpoaGp6UGlyZw?oc=5",
     "source": "농민신문",
-    "date": "2026-12-17T18:35:00+09:00",
+    "date": "2026-12-17T17:00:00+09:00",
     "tag": "고병원성 조류인플루엔자"
    },
    {
@@ -230,6 +238,13 @@
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZZTZQVjUwSzVMWEZUSkRaeE50UkpHV25kT3ViajR3RnRia0tlbE9qRko3OTByRFhqSE02QWlubl9ac1BpbmlWS0NPMHgwb1BWZEQ5bFhDYk5xZ9IBX0FVX3lxTFBDbUJENVMzdG8tQmFBcmRWLWxGTEJwUU5MRWFzc0FGSUhnS1dJd3JvYTNEV0xoNk1EZHdyYzhEaV9DN3N2NHZ4TS13YUIweE5ZWkJTVU00VExrNFU1bHNn?oc=5",
     "source": "경향신문",
     "date": "2026-12-16T17:00:00+09:00",
+    "tag": "구제역"
+   },
+   {
+    "title": "돼지구제역 발생농장 전면살처분은 면했지만…",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jd0VyajFSRkRwYTJHakVreGpVWG9wVXNfQ0NFM053TExEcll5YjRxeVZDOTRzUTJ0eVE5X1dZdUFPbV8wT1Bia2xPLXo3eXVmSEZMM1JDVS04VTJ0MVRSN1BONUxGVlZ0?oc=5",
+    "source": "축산신문",
+    "date": "2026-12-16T12:36:43+09:00",
     "tag": "구제역"
    },
    {
@@ -266,20 +281,6 @@
     "source": "KBS 뉴스",
     "date": "2026-12-11T17:00:00+09:00",
     "tag": "럼피스킨"
-   },
-   {
-    "title": "경기 안성 돼지농장 2곳서 구제역 추가 발생",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqVmZ6dGFFU18xZXV0NWdGT1BSbkpCR3Zjc3ZCTTZNaFMybjBZLXlCYUlkYmcxWG81VTF4MTJZTzRQeVhiVVhDT05SYzRJMVIxa01QSXozbk1PZjDSAWBBVV95cUxPVVZIdTR4VUxVSEF3QUNKVUJTNUoxMDFNWkhYOTNOMG5jVzk3dnlTYkpzbmVSOWlQcXprUHVaaGVPdmZHVnRBNlhUNE5QdjhWVnE1T0V3WEc5UVZIbjlMV2Q?oc=5",
-    "source": "연합뉴스",
-    "date": "2026-12-10T17:00:00+09:00",
-    "tag": "구제역"
-   },
-   {
-    "title": "[속보] 경기 안성서 구제역 추가 발생…양돈장 2곳 동시 확진",
-    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE02c2hlXzdUbkdoaUtjcXZXdnh6d3pGQXFYZS1Ic1hzZzB6dF9WNGhzMzB5QW1oOFVQN01Lelp1TENmWVRtbkNURWlZU0NhbHcwZVlQZldCZTBJTGI2T0xCNnpB?oc=5",
-    "source": "돼지와사람",
-    "date": "2026-12-10T17:00:00+09:00",
-    "tag": "구제역"
    }
   ]
  },
