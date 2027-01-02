@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T10:46+09:00",
+ "updated": "2027-01-02T10:47+09:00",
  "status": {
   "news": {
    "state": "ok"
@@ -12,11 +12,16 @@
    "msg": "KAMIS_KEY / KAMIS_ID 미설정"
   },
   "stats": {
-   "state": "error",
-   "msg": "URLError: <urlopen error timed out>"
+   "state": "ok"
   }
  },
  "news": [
+  {
+   "title": "[신년사] 오세진 축산관련단체협의회 회장/(사)대한양계협회 회장",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5fUUlQUXRMTk5Od25nWlIyTk9ONVkxQklmazFjRzhDYUY3aWJEdEw4UFNYZEM5RkNXQ2lqeE5NSVFadnlzNS1YZVBCeUo1UmpPVzExUWdKYXBGSkdONlIzX2FaRDE1TU1R?oc=5",
+   "source": "농축유통신문",
+   "date": "2027-01-01T20:30:55+09:00"
+  },
   {
    "title": "[신년사] 박수진 축평원장 “연내 소 등급판정 전 물량 AI 적용…축산유통 디지털 전환 가속”",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ERDJuNFVMRzZuaVAtYVJuYUxELVdGQ0RTRWhxajhadFlITURFUUh0LTUwSXJDWnp5WEZmSFliSWZjd0FBSzNCa0lVYjN1R0V6WE04MEJ5YUhEbzNGSGFCNlMwNlNnSlU?oc=5",
@@ -72,22 +77,22 @@
    "date": "2026-12-30T18:43:22+09:00"
   },
   {
-   "title": "해남진도축협, 축산기자재종합물류센터 준공식 성료",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ZTEJCdVRES0pqTGw0eGJxWjZ2cXBGUEgtUHZpMDNMNEFLZ09wbE40SWFQcVpFeXdkRFE2TVAycTk5Q2l6S3M2QS1FQWd1WWc4Z2ZOQy1vQUxLVWNpWl9JR0hEbVZGWWtSLWc?oc=5",
-   "source": "농축유통신문",
-   "date": "2026-12-30T16:05:56+09:00"
+   "title": "세상을 떠난 축산직 공무원의 뜻, 16년째 이어가는 양구 축산인들",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YNkZ0cU1tbERiby05X3JNQ3pqWkQ5RTVoTjdocWxBMzNGSk1SclF0STBnMzgtYXFVbWZodGNHVEZJbmtIZXlPcmxhOVNXOVBEMnhwR0FaTi1iSTg?oc=5",
+   "source": "강원일보",
+   "date": "2026-12-30T16:15:58+09:00"
+  },
+  {
+   "title": "충주시 \"축산농가 간 모임 금지…구제역 방역 강화\"",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54dVZzdVRhRGRvWTJnUENJaWFTYzhrcFBtdHQxcHdqbEpPUTQ2M3lBWGZYbjRwOUdyZURFQ2lOSXJ4TGhBampnU2V3R1RNaXhEQTBGUDVWUmhTbmvSAWBBVV95cUxPTlJmRks0V3JZaHo2MmRVd05XdVFTNTFnYnhGanF6SW1hYmlvUFNZZkJfdEFGM0VQWmx0STFvekxzdHk2aTJlMldOU1JoMkhVX0pyVDBXeEJOeXRsTm5MbWg?oc=5",
+   "source": "연합뉴스",
+   "date": "2026-12-30T14:33:08+09:00"
   },
   {
    "title": "농협축산경제, ‘제9회 청정축산 환경대상’ 15곳 선정",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qWE4wOGJWQlBGVHYxU0dPNzU1aXlrakRVM3lMY2lTUk85ZERmcnVrVmN6SHhWcnotYlk3SkZEc1JLNHFqRVJLdjdoekJhWWZILVZxZGtOVXhZSXBXQlRHekJxbkJQdG5jWkVlQg?oc=5",
    "source": "한국농어민신문",
    "date": "2026-12-30T14:26:44+09:00"
-  },
-  {
-   "title": "GS리테일, 축산물 수급 안정 기여 공로로 국무총리 표창 수상",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFByYkctRG5uNXQ1Q1RVN3cwbHNaUEVMYzd6bnhmdjlkV0FydEFDVXIzLWdTWUlvRFhEbmRORDJHbHRZeC1TWFFTWW50UUtfbmJNUTh3R3VmUmZCaS1GdXdoT0xsUG1uWWRkWGc?oc=5",
-   "source": "퍼블릭뉴스통신",
-   "date": "2026-12-30T14:06:21+09:00"
   },
   {
    "title": "GS리테일, 축산물 수급 안정 기여…국무총리 표창 수상",
@@ -154,20 +159,14 @@
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xSVhoVHdydER1MG5YbTlteVAxSU9zTGJTQm9TdGlMcEd5U29lMlRmSklTQ1F0b2dDNmhlbnZOeEF5YlZlYzgtLWZXOE1XNDU2Q0dQaWM4MHp5eG0tbzMyNGFTaVZfTS14VEE?oc=5",
    "source": "한국면세뉴스",
    "date": "2026-12-30T09:09:56+09:00"
-  },
-  {
-   "title": "축산업 혁신·지속가능한 발전 이끈 유공자 정부포상",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE00RHZuRFRzejlLTzFvUU1CaXBLaDVEbnppOHRrdVpSMzhXMnFqenZnR19XRllLdnhlS21JQ0lUck95ekpvaFhBdkxYbDFpb2NNendHenFHSXd2c0JTb1N4MEN1Yw?oc=5",
-   "source": "축산신문",
-   "date": "2026-12-30T08:55:12+09:00"
   }
  ],
  "disease": {
   "counts": {
-   "구제역": 14,
-   "아프리카돼지열병": 15,
-   "고병원성 조류인플루엔자": 9,
-   "럼피스킨": 6
+   "구제역": 9,
+   "아프리카돼지열병": 14,
+   "고병원성 조류인플루엔자": 5,
+   "럼피스킨": 5
   },
   "items": [
    {
@@ -178,32 +177,18 @@
     "tag": "아프리카돼지열병"
    },
    {
-    "title": "경기도, 고병원성조류인플루엔자 백신 전문가 특강…방역 역량 강화",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPb251LWxPZjMyakdHWlRwX3VOREFCczZDWS1nREE0aExkaXF6a0pWeFdUMWdPcUZON3hoV0ZMSkx6Z08yZDJGbHA0X0RvV2lhNUtVeUtJOFlrbW1INWk0WjJCc3pZSHpoV3lIX2VBczlNUC10M0tXd0paQkZ2dUNOdmJiQnk?oc=5",
-    "source": "경기도뉴스포털",
-    "date": "2026-12-28T07:00:00+09:00",
-    "tag": "고병원성 조류인플루엔자"
-   },
-   {
-    "title": "충북 청주·충주서 구제역 추가 발생…151마리 양성",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2QmlPcWE1eUJOX3ZwRmNJZ09oazI2M1A0Mkx5RnNJMU5tZzk5dVhkSlc0TXptUXdsak8zQlFYVmZ3aE5VdVctb3A5Zl81M3RSTllzZVBJRGx1bUIyd3NVUnpuOWctRHM?oc=5",
-    "source": "연합뉴스TV",
-    "date": "2026-12-25T21:40:00+09:00",
-    "tag": "구제역"
-   },
-   {
-    "title": "중앙백신연구소, 소 럼피스킨 백신 국내 품목허가…2027년 출시 목표",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1fZ1VqcG96eDhjVnF2MGsyNGd4T1A0eXc4RlctZi1nQ0lDY1FDOEg2a0NQRW4zVXFJb29YWGNpVzU3YXVNd29NZUJpbXlkdnlkU3JSaTJTdy13MTFucWdlWGluZjdYUDlFa1psRA?oc=5",
-    "source": "뉴스탭",
-    "date": "2026-12-25T17:00:00+09:00",
-    "tag": "럼피스킨"
-   },
-   {
-    "title": "중앙백신연구소, 럼피스킨 백신 국내최초 품목허가 획득",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE10cGxVZ21ob3Q4T2M3TlFOZ3hLcy1zTm1LZ2RHZTVrYWg3T283azY2Y1duQjlMVDBQUUJnaG5iZWpjUTNOLTFXN094WFhjZDR2ZktTUlh1TDJNajFZVHRTNjN2QWNPNjdI?oc=5",
+    "title": "럼피스킨 600건 돌파…방역체계 재정비 시급",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UZW9WY3RYUGxHNF9QS0Y0QUFZdXVOUXNPVEotOVBhbVFYRTNVdmM1d0R1M2FlLXR0ZXBVVGdsd2lZTlJnRkttZVNVX0FKUUIxb2xFWHMwcHBlaXBldnc1WklxTV9QcFNk?oc=5",
     "source": "축산신문",
-    "date": "2026-12-25T09:05:55+09:00",
+    "date": "2026-12-30T10:52:17+09:00",
     "tag": "럼피스킨"
+   },
+   {
+    "title": "충북 청주·충주서 구제역 추가 확인…양성 151두 확인",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xSVF1OXBsQkJWcjdaSjJRSkNnd19wMHFoRWExY2tXQnBOVmRGZ1RwYlk3QnZreUE4VWo0WnRKZWN0cEtMSnBVMFgtZ1dsa3pBMTNnb1ZVRlJ2S0HSAWBBVV95cUxOTWxYWVJfcUk3UE53SS05WEptQmE3eGdLb3FtMS1sZFh6Rm0xNGROOUZhbkRuSThpMFlkcjZQNmhVOUJfU05zMlBXTzZrZmtVU25rOE5hN2l4N2JPUnh6cXY?oc=5",
+    "source": "연합뉴스",
+    "date": "2026-12-25T20:06:41+09:00",
+    "tag": "구제역"
    },
    {
     "title": "중앙백신연구소, 럼피스킨 백신 ‘보비샷 럼피스킨 주’ 품목허가..2027년 출시",
@@ -227,6 +212,13 @@
     "tag": "고병원성 조류인플루엔자"
    },
    {
+    "title": "충남도, 당진서 고병원성 조류인플루엔자·구제역 방역 점검",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBsc3F5WDY5LUtuYm1Hc0xSdVFiV1BIMGhXVk90TlUwQ3A3aXRuczVieFFZTzMyb2k3Y1JxR3pfVGNIbW1PbGpTMDVzZFpSckx2VTljR1pIekdneTZQMDlMSm5Ob0R6ZGZM?oc=5",
+    "source": "당진신문",
+    "date": "2026-12-22T17:00:00+09:00",
+    "tag": "고병원성 조류인플루엔자"
+   },
+   {
     "title": "“고병원성 조류인플루엔자 막아라”…정부, 충남지역 방역현장 점검",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KSW52akxnY21jMGdjWmM5LUlKVUx3QnptXzB6eFM2WEVKQ0JqV1RWUnh3T0VqallVdzhWYVZUNzVZclF2QjkwRlhWMzI2Yjc1OHpoaGp6UGlyZw?oc=5",
     "source": "농민신문",
@@ -244,7 +236,7 @@
     "title": "돼지구제역 발생농장 전면살처분은 면했지만…",
     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jd0VyajFSRkRwYTJHakVreGpVWG9wVXNfQ0NFM053TExEcll5YjRxeVZDOTRzUTJ0eVE5X1dZdUFPbV8wT1Bia2xPLXo3eXVmSEZMM1JDVS04VTJ0MVRSN1BONUxGVlZ0?oc=5",
     "source": "축산신문",
-    "date": "2026-12-16T12:36:43+09:00",
+    "date": "2026-12-16T17:00:00+09:00",
     "tag": "구제역"
    },
    {
@@ -255,10 +247,10 @@
     "tag": "럼피스킨"
    },
    {
-    "title": "반크, 법령 속 ‘아프리카돼지열병’ 명칭 바꾸기 촉구…28곳 개선 요구",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9uM25oY2s4Vi1KUkJzRl9iQTdmWUVqcEVUSE4wXzFyUHB0Q2w0RTJhUGlCd1dXMWx3bDAybmpET2xQU2lSdDFYdXpjWTVpZ1pqQW5zd1JIS0RjNXAtcHk4S0k1VlhmdHQt?oc=5",
-    "source": "한국NGO신문",
-    "date": "2026-12-11T17:00:00+09:00",
+    "title": "구제역·ASF 최초 신고 땐 최대 100% 보상…돈사 전실 기준도 완화",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5yV0hsZ2kxUFlTdjgwRERrLW1QWW1oSEprS0VQR2FYa2hzSTZyNHJTeFNpMWhuNjR4eDNlS3NmSnN3d3dQRzdVWmt6dzVhM1JEM2VtSEZFNDVkc18yYkUzam9n?oc=5",
+    "source": "돼지와사람",
+    "date": "2026-12-13T17:00:00+09:00",
     "tag": "아프리카돼지열병"
    },
    {
@@ -281,6 +273,13 @@
     "source": "KBS 뉴스",
     "date": "2026-12-11T17:00:00+09:00",
     "tag": "럼피스킨"
+   },
+   {
+    "title": "[북한읽기] 국경없는 조류인플루엔자…한반도 공동 방역 필요하다",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1zYnVaa2l6dS1icElrN1JNUnc5OTdJT1h2WFZ3aThELWxvQkZuejlZRU0tU2haaTlaYU04dGpCd2EteXBhTVZGdzZ5bw?oc=5",
+    "source": "데일리NK",
+    "date": "2026-12-11T12:34:01+09:00",
+    "tag": "고병원성 조류인플루엔자"
    }
   ]
  },
